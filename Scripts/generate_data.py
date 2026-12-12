@@ -84,7 +84,8 @@ for i in range(1, N_SHIPMENTS + 1):
     etd_actual = min(etd_planned + timedelta(days=random.choice([0, 0, 0, 1, 1, 2, 3])), TODAY)
     eta_planned = etd_planned + timedelta(days=planned_transit)
     delay = delay_days(modal, RELIABILITY[carrier_id])
-    arrival = etd_actual + timedelta(days=planned_transit + delay)
+    arrival = eta_planned + timedelta(days=delay)  # delay measured against the planned ETA
+    arrival = max(arrival, etd_actual + timedelta(days=1))  # transit is at least 1 day
 
     if arrival <= TODAY:
         status, eta_actual = "Delivered", arrival

@@ -1,13 +1,13 @@
 shipment_id,origin_country,origin_city,destination_country,destination_city,carrier_id,modal,incoterm,etd_planned,etd_actual,eta_planned,eta_actual,status,freight_cost_usd
-SHP-2026-0001,Germany,Frankfurt,Brazil,Sao Paulo (GRU),5,Air,FCA,2026-09-21,2026-09-23,2026-09-25,2026-09-27,Delivered,11775.49
+SHP-2026-0001,Germany,Frankfurt,Brazil,Sao Paulo (GRU),5,Air,FCA,2026-09-21,2026-09-23,2026-09-25,2026-09-25,Delivered,11775.49
 SHP-2026-0002,Brazil,Itajai,China,Shanghai,2,Sea,EXW,2026-09-27,2026-09-27,2026-10-30,2026-10-30,Delivered,9170.54
 SHP-2026-0003,China,Shenzhen,Brazil,Rio de Janeiro,1,Sea,FOB,2026-11-14,2026-11-16,2026-12-22,,In Transit,7225.2
 SHP-2026-0004,Brazil,Sao Paulo,Uruguay,Montevideo,9,Road,FCA,2026-11-06,2026-11-06,2026-11-10,2026-11-16,Delivered,4927.61
-SHP-2026-0005,Germany,Hamburg,Brazil,Santos,3,Sea,FCA,2026-09-09,2026-09-10,2026-10-01,2026-10-02,Delivered,8831.15
+SHP-2026-0005,Germany,Hamburg,Brazil,Santos,3,Sea,FCA,2026-09-09,2026-09-10,2026-10-01,2026-10-01,Delivered,8831.15
 SHP-2026-0006,USA,Los Angeles,Brazil,Itajai,2,Sea,FOB,2026-11-03,2026-11-03,2026-12-05,,Delayed,2500.0
 SHP-2026-0007,USA,Miami,Brazil,Sao Paulo (GRU),6,Air,FCA,2026-09-16,2026-09-16,2026-09-20,2026-09-21,Delivered,5204.0
 SHP-2026-0008,Brazil,Paranagua,China,Shanghai,2,Sea,EXW,2026-11-11,2026-11-11,2026-12-17,,In Transit,8203.82
-SHP-2026-0009,Chile,Santiago,Brazil,Foz do Iguacu,10,Road,DAP,2026-11-16,2026-11-19,2026-11-23,2026-11-26,Delivered,4894.33
+SHP-2026-0009,Chile,Santiago,Brazil,Foz do Iguacu,10,Road,DAP,2026-11-16,2026-11-19,2026-11-23,2026-11-23,Delivered,4894.33
 SHP-2026-0010,Brazil,Paranagua,Germany,Hamburg,1,Sea,FOB,2026-12-04,2026-12-06,2026-12-26,,In Transit,8419.19
 SHP-2026-0011,Chile,Santiago,Brazil,Sao Paulo (GRU),7,Air,EXW,2026-11-23,2026-11-23,2026-11-27,2026-11-27,Delivered,9238.4
 SHP-2026-0012,Brazil,Foz do Iguacu,Chile,Santiago,8,Road,FCA,2026-10-31,2026-10-31,2026-11-07,2026-11-07,Delivered,2805.46
@@ -17,72 +17,72 @@ SHP-2026-0015,USA,Houston,Brazil,Rio de Janeiro,1,Sea,EXW,2026-11-22,2026-11-24,
 SHP-2026-0016,Germany,Frankfurt,Brazil,Sao Paulo (GRU),7,Air,CPT,2026-11-28,2026-11-28,2026-12-03,2026-12-05,Delivered,8416.81
 SHP-2026-0017,Paraguay,Asuncion,Brazil,Foz do Iguacu,9,Road,DAP,2026-11-30,2026-11-30,2026-12-04,2026-12-06,Delivered,2071.1
 SHP-2026-0018,Brazil,Itajai,Netherlands,Rotterdam,3,Sea,FOB,2026-07-23,2026-07-23,2026-08-17,2026-08-19,Delivered,6118.98
-SHP-2026-0019,USA,Houston,Brazil,Santos,3,Sea,CIF,2026-09-29,2026-10-01,2026-10-18,2026-10-22,Delivered,9298.55
+SHP-2026-0019,USA,Houston,Brazil,Santos,3,Sea,CIF,2026-09-29,2026-10-01,2026-10-18,2026-10-20,Delivered,9298.55
 SHP-2026-0020,Spain,Valencia,Brazil,Paranagua,4,Sea,CIF,2026-09-13,2026-09-13,2026-09-30,2026-09-30,Delivered,8411.17
-SHP-2026-0021,Brazil,Sao Paulo (GRU),China,Shanghai,6,Air,FCA,2026-10-05,2026-10-06,2026-10-11,2026-10-12,Delivered,17076.4
+SHP-2026-0021,Brazil,Sao Paulo (GRU),China,Shanghai,6,Air,FCA,2026-10-05,2026-10-06,2026-10-11,2026-10-11,Delivered,17076.4
 SHP-2026-0022,Brazil,Santos,USA,Los Angeles,3,Sea,CIF,2026-11-23,2026-11-23,2026-12-25,,In Transit,8010.13
-SHP-2026-0023,Spain,Valencia,Brazil,Itajai,1,Sea,DAP,2026-11-02,2026-11-03,2026-11-23,2026-11-24,Delivered,3277.17
+SHP-2026-0023,Spain,Valencia,Brazil,Itajai,1,Sea,DAP,2026-11-02,2026-11-03,2026-11-23,2026-11-23,Delivered,3277.17
 SHP-2026-0024,Argentina,Buenos Aires,Brazil,Itajai,4,Sea,EXW,2026-10-29,2026-10-29,2026-11-06,2026-11-06,Delivered,6873.15
-SHP-2026-0025,Brazil,Santos,Germany,Hamburg,2,Sea,FCA,2026-10-09,2026-10-12,2026-11-03,2026-11-08,Delivered,8623.25
+SHP-2026-0025,Brazil,Santos,Germany,Hamburg,2,Sea,FCA,2026-10-09,2026-10-12,2026-11-03,2026-11-05,Delivered,8623.25
 SHP-2026-0026,Paraguay,Asuncion,Brazil,Foz do Iguacu,8,Road,CPT,2026-12-05,2026-12-05,2026-12-09,2026-12-10,Delivered,2862.79
-SHP-2026-0027,Brazil,Campinas (VCP),Germany,Frankfurt,7,Air,DDP,2026-10-28,2026-10-31,2026-11-02,2026-11-05,Delivered,14440.37
+SHP-2026-0027,Brazil,Campinas (VCP),Germany,Frankfurt,7,Air,DDP,2026-10-28,2026-10-31,2026-11-02,2026-11-02,Delivered,14440.37
 SHP-2026-0028,Brazil,Foz do Iguacu,Chile,Santiago,8,Road,CPT,2026-09-26,2026-09-26,2026-10-03,2026-10-03,Delivered,3233.23
-SHP-2026-0029,Brazil,Foz do Iguacu,Uruguay,Montevideo,10,Road,DAP,2026-09-18,2026-09-21,2026-09-23,2026-09-30,Delivered,3214.35
+SHP-2026-0029,Brazil,Foz do Iguacu,Uruguay,Montevideo,10,Road,DAP,2026-09-18,2026-09-21,2026-09-23,2026-09-27,Delivered,3214.35
 SHP-2026-0030,USA,Los Angeles,Brazil,Santos,2,Sea,DAP,2026-10-15,2026-10-15,2026-11-16,2026-11-18,Delivered,2844.89
 SHP-2026-0031,Brazil,Santos,Argentina,Buenos Aires,4,Sea,FOB,2026-09-19,2026-09-19,2026-09-24,2026-10-08,Delivered,3526.51
-SHP-2026-0032,China,Shanghai,Brazil,Campinas (VCP),5,Air,FCA,2026-10-10,2026-10-12,2026-10-15,2026-10-17,Delivered,17463.76
+SHP-2026-0032,China,Shanghai,Brazil,Campinas (VCP),5,Air,FCA,2026-10-10,2026-10-12,2026-10-15,2026-10-15,Delivered,17463.76
 SHP-2026-0033,Brazil,Itajai,China,Shenzhen,2,Sea,EXW,2026-09-13,2026-09-13,2026-10-21,2026-10-22,Delivered,2330.97
-SHP-2026-0034,Paraguay,Asuncion,Brazil,Uruguaiana,9,Road,EXW,2026-10-09,2026-10-10,2026-10-13,2026-10-18,Delivered,2772.97
+SHP-2026-0034,Paraguay,Asuncion,Brazil,Uruguaiana,9,Road,EXW,2026-10-09,2026-10-10,2026-10-13,2026-10-17,Delivered,2772.97
 SHP-2026-0035,Netherlands,Rotterdam,Brazil,Itajai,1,Sea,EXW,2026-11-21,2026-11-24,2026-12-14,,In Transit,7199.11
 SHP-2026-0036,Argentina,Buenos Aires,Brazil,Rio de Janeiro,2,Sea,FCA,2026-12-02,2026-12-02,2026-12-07,2026-12-07,Delivered,4157.79
 SHP-2026-0037,Brazil,Santos,Germany,Hamburg,3,Sea,EXW,2026-11-29,2026-11-30,2026-12-23,,Exception,7487.26
-SHP-2026-0038,Argentina,Buenos Aires,Brazil,Paranagua,1,Sea,CIF,2026-08-27,2026-08-28,2026-09-01,2026-09-04,Delivered,5191.61
-SHP-2026-0039,Brazil,Paranagua,China,Shenzhen,3,Sea,DAP,2026-09-17,2026-09-18,2026-10-25,2026-10-26,Delivered,7772.84
+SHP-2026-0038,Argentina,Buenos Aires,Brazil,Paranagua,1,Sea,CIF,2026-08-27,2026-08-28,2026-09-01,2026-09-03,Delivered,5191.61
+SHP-2026-0039,Brazil,Paranagua,China,Shenzhen,3,Sea,DAP,2026-09-17,2026-09-18,2026-10-25,2026-10-25,Delivered,7772.84
 SHP-2026-0040,Brazil,Sao Paulo (GRU),Germany,Frankfurt,7,Air,EXW,2026-10-02,2026-10-02,2026-10-07,2026-10-07,Delivered,5179.3
-SHP-2026-0041,Chile,Santiago,Brazil,Sao Paulo (GRU),6,Air,FCA,2026-10-18,2026-10-20,2026-10-21,2026-10-23,Delivered,15364.79
-SHP-2026-0042,Spain,Valencia,Brazil,Rio de Janeiro,4,Sea,EXW,2026-10-18,2026-10-19,2026-11-07,2026-11-08,Delivered,8648.56
+SHP-2026-0041,Chile,Santiago,Brazil,Sao Paulo (GRU),6,Air,FCA,2026-10-18,2026-10-20,2026-10-21,2026-10-21,Delivered,15364.79
+SHP-2026-0042,Spain,Valencia,Brazil,Rio de Janeiro,4,Sea,EXW,2026-10-18,2026-10-19,2026-11-07,2026-11-07,Delivered,8648.56
 SHP-2026-0043,Chile,Santiago,Brazil,Foz do Iguacu,9,Road,CPT,2026-08-16,2026-08-16,2026-08-24,2026-08-28,Delivered,3629.57
 SHP-2026-0044,Argentina,Buenos Aires,Brazil,Santos,4,Sea,FOB,2026-11-11,2026-11-11,2026-11-16,2026-11-18,Delivered,8459.81
 SHP-2026-0045,Argentina,Buenos Aires,Brazil,Rio de Janeiro,2,Sea,FOB,2026-12-07,2026-12-09,2026-12-12,,In Transit,4192.78
-SHP-2026-0046,Argentina,Buenos Aires,Brazil,Paranagua,1,Sea,CIF,2026-11-14,2026-11-16,2026-11-24,2026-11-28,Delivered,9347.88
-SHP-2026-0047,Brazil,Itajai,China,Shanghai,4,Sea,DAP,2026-09-23,2026-09-26,2026-10-27,2026-11-01,Delivered,8462.51
-SHP-2026-0048,Brazil,Campinas (VCP),USA,Miami,7,Air,CPT,2026-09-20,2026-09-22,2026-09-24,2026-09-30,Delivered,8668.4
+SHP-2026-0046,Argentina,Buenos Aires,Brazil,Paranagua,1,Sea,CIF,2026-11-14,2026-11-16,2026-11-24,2026-11-26,Delivered,9347.88
+SHP-2026-0047,Brazil,Itajai,China,Shanghai,4,Sea,DAP,2026-09-23,2026-09-26,2026-10-27,2026-10-29,Delivered,8462.51
+SHP-2026-0048,Brazil,Campinas (VCP),USA,Miami,7,Air,CPT,2026-09-20,2026-09-22,2026-09-24,2026-09-28,Delivered,8668.4
 SHP-2026-0049,Brazil,Paranagua,USA,Los Angeles,4,Sea,DAP,2026-07-28,2026-07-28,2026-08-30,2026-08-31,Delivered,4406.92
 SHP-2026-0050,USA,Miami,Brazil,Sao Paulo (GRU),6,Air,FCA,2026-10-06,2026-10-06,2026-10-09,2026-10-10,Delivered,9396.37
-SHP-2026-0051,Brazil,Paranagua,Germany,Hamburg,3,Sea,FCA,2026-11-01,2026-11-03,2026-11-27,2026-12-07,Delivered,3148.03
+SHP-2026-0051,Brazil,Paranagua,Germany,Hamburg,3,Sea,FCA,2026-11-01,2026-11-03,2026-11-27,2026-12-05,Delivered,3148.03
 SHP-2026-0052,Spain,Valencia,Brazil,Rio de Janeiro,1,Sea,EXW,2026-10-17,2026-10-17,2026-11-07,2026-11-08,Delivered,9404.92
 SHP-2026-0053,China,Shanghai,Brazil,Itajai,3,Sea,DAP,2026-11-03,2026-11-03,2026-12-10,2026-12-10,Delivered,8811.75
 SHP-2026-0054,China,Shenzhen,Brazil,Paranagua,3,Sea,CIF,2026-10-04,2026-10-04,2026-11-12,2026-11-16,Delivered,6262.72
 SHP-2026-0055,Argentina,Buenos Aires,Brazil,Itajai,3,Sea,CIF,2026-09-20,2026-09-20,2026-09-27,2026-10-14,Delivered,9214.28
-SHP-2026-0056,Brazil,Foz do Iguacu,Chile,Santiago,8,Road,EXW,2026-10-01,2026-10-03,2026-10-09,2026-10-12,Delivered,4436.39
+SHP-2026-0056,Brazil,Foz do Iguacu,Chile,Santiago,8,Road,EXW,2026-10-01,2026-10-03,2026-10-09,2026-10-10,Delivered,4436.39
 SHP-2026-0057,USA,Los Angeles,Brazil,Itajai,4,Sea,FCA,2026-11-28,2026-11-28,2026-12-26,,Exception,3607.96
 SHP-2026-0058,Chile,Santiago,Brazil,Sao Paulo (GRU),5,Air,EXW,2026-08-09,2026-08-09,2026-08-13,2026-08-13,Delivered,6102.5
 SHP-2026-0059,China,Shenzhen,Brazil,Rio de Janeiro,2,Sea,CIF,2026-11-21,2026-11-23,2026-12-30,,Exception,4368.02
-SHP-2026-0060,Spain,Valencia,Brazil,Santos,2,Sea,FOB,2026-07-18,2026-07-19,2026-08-04,2026-08-05,Delivered,2646.43
-SHP-2026-0061,Argentina,Buenos Aires,Brazil,Santos,4,Sea,FCA,2026-09-14,2026-09-15,2026-09-22,2026-09-25,Delivered,5679.56
+SHP-2026-0060,Spain,Valencia,Brazil,Santos,2,Sea,FOB,2026-07-18,2026-07-19,2026-08-04,2026-08-04,Delivered,2646.43
+SHP-2026-0061,Argentina,Buenos Aires,Brazil,Santos,4,Sea,FCA,2026-09-14,2026-09-15,2026-09-22,2026-09-24,Delivered,5679.56
 SHP-2026-0062,Brazil,Foz do Iguacu,Chile,Santiago,9,Road,EXW,2026-12-03,2026-12-03,2026-12-11,2026-12-11,Delivered,1182.43
 SHP-2026-0063,Brazil,Santos,Germany,Hamburg,4,Sea,FOB,2026-10-28,2026-10-28,2026-11-22,2026-11-24,Delivered,4870.22
-SHP-2026-0064,Brazil,Sao Paulo,Uruguay,Montevideo,8,Road,FCA,2026-10-16,2026-10-17,2026-10-20,2026-10-26,Delivered,2317.48
+SHP-2026-0064,Brazil,Sao Paulo,Uruguay,Montevideo,8,Road,FCA,2026-10-16,2026-10-17,2026-10-20,2026-10-25,Delivered,2317.48
 SHP-2026-0065,Brazil,Sao Paulo (GRU),Germany,Frankfurt,6,Air,DAP,2026-11-20,2026-11-20,2026-11-25,2026-11-25,Delivered,4546.26
-SHP-2026-0066,USA,Miami,Brazil,Campinas (VCP),5,Air,CPT,2026-11-15,2026-11-18,2026-11-18,2026-11-21,Delivered,8135.56
-SHP-2026-0067,Brazil,Campinas (VCP),China,Shanghai,5,Air,CPT,2026-11-06,2026-11-08,2026-11-11,2026-11-13,Delivered,16226.8
+SHP-2026-0066,USA,Miami,Brazil,Campinas (VCP),5,Air,CPT,2026-11-15,2026-11-18,2026-11-18,2026-11-19,Delivered,8135.56
+SHP-2026-0067,Brazil,Campinas (VCP),China,Shanghai,5,Air,CPT,2026-11-06,2026-11-08,2026-11-11,2026-11-11,Delivered,16226.8
 SHP-2026-0068,Brazil,Santos,USA,Houston,3,Sea,CIF,2026-11-30,2026-12-02,2026-12-21,,In Transit,4174.83
 SHP-2026-0069,Brazil,Foz do Iguacu,Argentina,Buenos Aires,9,Road,EXW,2026-09-19,2026-09-19,2026-09-24,2026-09-24,Delivered,3051.13
 SHP-2026-0070,USA,Miami,Brazil,Campinas (VCP),7,Air,FCA,2026-12-08,2026-12-08,2026-12-12,,In Transit,16780.5
 SHP-2026-0071,USA,Houston,Brazil,Paranagua,3,Sea,CIF,2026-12-03,2026-12-05,2026-12-22,,In Transit,4490.19
-SHP-2026-0072,Chile,Santiago,Brazil,Campinas (VCP),5,Air,DAP,2026-09-30,2026-10-01,2026-10-04,2026-10-05,Delivered,15936.55
+SHP-2026-0072,Chile,Santiago,Brazil,Campinas (VCP),5,Air,DAP,2026-09-30,2026-10-01,2026-10-04,2026-10-04,Delivered,15936.55
 SHP-2026-0073,China,Shanghai,Brazil,Santos,3,Sea,FCA,2026-09-04,2026-09-04,2026-10-08,2026-10-08,Delivered,6535.56
-SHP-2026-0074,Brazil,Campinas (VCP),Germany,Frankfurt,5,Air,FCA,2026-10-28,2026-10-31,2026-11-01,2026-11-04,Delivered,17732.26
+SHP-2026-0074,Brazil,Campinas (VCP),Germany,Frankfurt,5,Air,FCA,2026-10-28,2026-10-31,2026-11-01,2026-11-01,Delivered,17732.26
 SHP-2026-0075,Brazil,Itajai,China,Shanghai,3,Sea,FCA,2026-10-04,2026-10-04,2026-11-10,2026-11-12,Delivered,3987.93
-SHP-2026-0076,Brazil,Campinas (VCP),China,Shanghai,5,Air,EXW,2026-10-01,2026-10-04,2026-10-06,2026-10-14,Delivered,4220.49
-SHP-2026-0077,Brazil,Itajai,China,Shenzhen,2,Sea,FCA,2026-09-16,2026-09-19,2026-10-24,2026-10-31,Delivered,6896.86
-SHP-2026-0078,Argentina,Buenos Aires,Brazil,Paranagua,3,Sea,EXW,2026-11-14,2026-11-16,2026-11-23,2026-12-05,Delivered,5911.89
+SHP-2026-0076,Brazil,Campinas (VCP),China,Shanghai,5,Air,EXW,2026-10-01,2026-10-04,2026-10-06,2026-10-11,Delivered,4220.49
+SHP-2026-0077,Brazil,Itajai,China,Shenzhen,2,Sea,FCA,2026-09-16,2026-09-19,2026-10-24,2026-10-28,Delivered,6896.86
+SHP-2026-0078,Argentina,Buenos Aires,Brazil,Paranagua,3,Sea,EXW,2026-11-14,2026-11-16,2026-11-23,2026-12-03,Delivered,5911.89
 SHP-2026-0079,Paraguay,Asuncion,Brazil,Foz do Iguacu,10,Road,FCA,2026-08-27,2026-08-27,2026-08-30,2026-08-30,Delivered,3284.53
-SHP-2026-0080,Chile,Santiago,Brazil,Foz do Iguacu,8,Road,FCA,2026-08-11,2026-08-12,2026-08-19,2026-08-20,Delivered,1913.85
-SHP-2026-0081,Netherlands,Rotterdam,Brazil,Rio de Janeiro,3,Sea,CIF,2026-10-26,2026-10-27,2026-11-20,2026-11-21,Delivered,1946.33
-SHP-2026-0082,Brazil,Rio de Janeiro,China,Shenzhen,1,Sea,FCA,2026-09-03,2026-09-04,2026-10-07,2026-10-08,Delivered,6666.05
-SHP-2026-0083,USA,Miami,Brazil,Campinas (VCP),5,Air,DAP,2026-11-04,2026-11-05,2026-11-07,2026-11-09,Delivered,17711.8
-SHP-2026-0084,Brazil,Sao Paulo,Uruguay,Montevideo,8,Road,DAP,2026-09-05,2026-09-07,2026-09-09,2026-09-12,Delivered,3616.46
+SHP-2026-0080,Chile,Santiago,Brazil,Foz do Iguacu,8,Road,FCA,2026-08-11,2026-08-12,2026-08-19,2026-08-19,Delivered,1913.85
+SHP-2026-0081,Netherlands,Rotterdam,Brazil,Rio de Janeiro,3,Sea,CIF,2026-10-26,2026-10-27,2026-11-20,2026-11-20,Delivered,1946.33
+SHP-2026-0082,Brazil,Rio de Janeiro,China,Shenzhen,1,Sea,FCA,2026-09-03,2026-09-04,2026-10-07,2026-10-07,Delivered,6666.05
+SHP-2026-0083,USA,Miami,Brazil,Campinas (VCP),5,Air,DAP,2026-11-04,2026-11-05,2026-11-07,2026-11-08,Delivered,17711.8
+SHP-2026-0084,Brazil,Sao Paulo,Uruguay,Montevideo,8,Road,DAP,2026-09-05,2026-09-07,2026-09-09,2026-09-10,Delivered,3616.46
 SHP-2026-0085,Spain,Valencia,Brazil,Rio de Janeiro,3,Sea,EXW,2026-09-18,2026-09-18,2026-10-04,2026-10-04,Delivered,8466.65
 SHP-2026-0086,USA,Houston,Brazil,Rio de Janeiro,2,Sea,CIF,2026-11-16,2026-11-16,2026-12-08,,Delayed,9462.26
 SHP-2026-0087,Brazil,Campinas (VCP),China,Shanghai,6,Air,FCA,2026-12-06,2026-12-09,2026-12-12,,In Transit,6973.24
@@ -90,77 +90,77 @@ SHP-2026-0088,Brazil,Rio de Janeiro,China,Shanghai,1,Sea,FCA,2026-12-04,2026-12-
 SHP-2026-0089,Brazil,Itajai,Germany,Hamburg,3,Sea,EXW,2026-12-07,2026-12-07,2026-12-29,,In Transit,2706.76
 SHP-2026-0090,China,Shenzhen,Brazil,Rio de Janeiro,1,Sea,EXW,2026-07-29,2026-07-29,2026-09-06,2026-09-06,Delivered,6034.98
 SHP-2026-0091,Germany,Hamburg,Brazil,Paranagua,1,Sea,FCA,2026-12-07,2026-12-08,2027-01-01,,In Transit,6047.68
-SHP-2026-0092,Brazil,Itajai,China,Shenzhen,1,Sea,CIF,2026-10-27,2026-10-28,2026-12-03,2026-12-04,Delivered,7711.92
-SHP-2026-0093,USA,Miami,Brazil,Campinas (VCP),6,Air,FCA,2026-11-23,2026-11-24,2026-11-27,2026-11-28,Delivered,12139.31
-SHP-2026-0094,Brazil,Sao Paulo (GRU),USA,Miami,7,Air,EXW,2026-08-05,2026-08-08,2026-08-08,2026-08-11,Delivered,14457.78
-SHP-2026-0095,Brazil,Santos,China,Shanghai,4,Sea,EXW,2026-10-30,2026-10-31,2026-12-02,2026-12-04,Delivered,6471.28
+SHP-2026-0092,Brazil,Itajai,China,Shenzhen,1,Sea,CIF,2026-10-27,2026-10-28,2026-12-03,2026-12-03,Delivered,7711.92
+SHP-2026-0093,USA,Miami,Brazil,Campinas (VCP),6,Air,FCA,2026-11-23,2026-11-24,2026-11-27,2026-11-27,Delivered,12139.31
+SHP-2026-0094,Brazil,Sao Paulo (GRU),USA,Miami,7,Air,EXW,2026-08-05,2026-08-08,2026-08-08,2026-08-09,Delivered,14457.78
+SHP-2026-0095,Brazil,Santos,China,Shanghai,4,Sea,EXW,2026-10-30,2026-10-31,2026-12-02,2026-12-03,Delivered,6471.28
 SHP-2026-0096,Brazil,Rio de Janeiro,China,Shenzhen,1,Sea,FCA,2026-10-28,2026-10-28,2026-12-03,2026-12-04,Delivered,9079.46
 SHP-2026-0097,Argentina,Buenos Aires,Brazil,Rio de Janeiro,2,Sea,CIF,2026-10-23,2026-10-23,2026-10-30,2026-11-16,Delivered,9243.49
-SHP-2026-0098,Brazil,Itajai,USA,Houston,1,Sea,EXW,2026-11-06,2026-11-07,2026-11-27,2026-11-28,Delivered,4591.43
-SHP-2026-0099,Brazil,Itajai,USA,Houston,1,Sea,EXW,2026-11-22,2026-11-23,2026-12-11,,Exception,2855.18
-SHP-2026-0100,Spain,Valencia,Brazil,Rio de Janeiro,3,Sea,FCA,2026-09-07,2026-09-07,2026-09-26,2026-09-26,Delivered,9345.21
-SHP-2026-0101,Chile,Santiago,Brazil,Sao Paulo (GRU),7,Air,CPT,2026-10-20,2026-10-22,2026-10-23,2026-10-26,Delivered,5046.19
+SHP-2026-0098,Brazil,Itajai,USA,Houston,1,Sea,EXW,2026-11-06,2026-11-07,2026-11-27,2026-11-27,Delivered,4591.43
+SHP-2026-0099,Brazil,Itajai,USA,Houston,1,Sea,CIF,2026-11-22,2026-11-23,2026-12-11,2026-12-11,Delivered,2148.84
+SHP-2026-0100,Brazil,Sao Paulo,Uruguay,Montevideo,9,Road,FCA,2026-10-22,2026-10-23,2026-10-27,2026-10-27,Delivered,2942.04
+SHP-2026-0101,Germany,Frankfurt,Brazil,Campinas (VCP),5,Air,CPT,2026-10-13,2026-10-13,2026-10-17,2026-10-18,Delivered,5046.19
 SHP-2026-0102,Brazil,Rio de Janeiro,China,Shanghai,2,Sea,CIF,2026-11-28,2026-11-28,2027-01-04,,In Transit,4215.9
 SHP-2026-0103,Chile,Santiago,Brazil,Campinas (VCP),7,Air,DAP,2026-08-02,2026-08-02,2026-08-05,2026-08-05,Delivered,17110.58
-SHP-2026-0104,Brazil,Foz do Iguacu,Chile,Santiago,10,Road,FCA,2026-09-07,2026-09-10,2026-09-15,2026-09-18,Delivered,1080.89
-SHP-2026-0105,Brazil,Sao Paulo (GRU),Germany,Frankfurt,5,Air,EXW,2026-10-01,2026-10-02,2026-10-05,2026-10-06,Delivered,3597.86
+SHP-2026-0104,Brazil,Foz do Iguacu,Chile,Santiago,10,Road,FCA,2026-09-07,2026-09-10,2026-09-15,2026-09-15,Delivered,1080.89
+SHP-2026-0105,Brazil,Sao Paulo (GRU),Germany,Frankfurt,5,Air,EXW,2026-10-01,2026-10-02,2026-10-05,2026-10-05,Delivered,3597.86
 SHP-2026-0106,Spain,Valencia,Brazil,Paranagua,4,Sea,CIF,2026-11-14,2026-11-14,2026-12-02,2026-12-07,Delivered,6822.7
 SHP-2026-0107,Brazil,Itajai,China,Shanghai,4,Sea,FCA,2026-11-13,2026-11-14,2026-12-15,,In Transit,9416.07
 SHP-2026-0108,Brazil,Rio de Janeiro,Spain,Valencia,1,Sea,CIF,2026-11-24,2026-11-26,2026-12-15,,In Transit,7631.08
 SHP-2026-0109,Netherlands,Rotterdam,Brazil,Paranagua,4,Sea,EXW,2026-11-11,2026-11-11,2026-12-04,2026-12-06,Delivered,3613.51
 SHP-2026-0110,China,Shenzhen,Brazil,Itajai,4,Sea,CIF,2026-08-16,2026-08-16,2026-09-24,2026-09-24,Delivered,3487.29
 SHP-2026-0111,Argentina,Buenos Aires,Brazil,Foz do Iguacu,10,Road,DAP,2026-10-19,2026-10-19,2026-10-24,2026-10-24,Delivered,1165.56
-SHP-2026-0112,USA,Miami,Brazil,Campinas (VCP),5,Air,DAP,2026-11-28,2026-11-29,2026-12-02,2026-12-03,Delivered,11293.72
+SHP-2026-0112,USA,Miami,Brazil,Campinas (VCP),5,Air,DAP,2026-11-28,2026-11-29,2026-12-02,2026-12-02,Delivered,11293.72
 SHP-2026-0113,China,Shenzhen,Brazil,Santos,1,Sea,DAP,2026-12-07,2026-12-08,2027-01-13,,In Transit,9333.17
 SHP-2026-0114,USA,Houston,Brazil,Paranagua,1,Sea,FOB,2026-11-24,2026-11-25,2026-12-12,,In Transit,3514.71
 SHP-2026-0115,Argentina,Buenos Aires,Brazil,Paranagua,4,Sea,DAP,2026-11-26,2026-11-26,2026-12-03,2026-12-09,Delivered,2048.07
 SHP-2026-0116,Brazil,Paranagua,Germany,Hamburg,1,Sea,EXW,2026-11-28,2026-11-28,2026-12-20,,In Transit,7748.54
-SHP-2026-0117,Argentina,Buenos Aires,Brazil,Rio de Janeiro,2,Sea,DAP,2026-07-27,2026-07-29,2026-08-01,2026-08-04,Delivered,7161.57
+SHP-2026-0117,Argentina,Buenos Aires,Brazil,Rio de Janeiro,2,Sea,DAP,2026-07-27,2026-07-29,2026-08-01,2026-08-02,Delivered,7161.57
 SHP-2026-0118,Chile,Santiago,Brazil,Campinas (VCP),6,Air,DAP,2026-11-04,2026-11-04,2026-11-07,2026-11-07,Delivered,16817.84
 SHP-2026-0119,Spain,Valencia,Brazil,Itajai,2,Sea,CIF,2026-11-21,2026-11-21,2026-12-07,,Delayed,7608.35
-SHP-2026-0120,Brazil,Itajai,Argentina,Buenos Aires,3,Sea,DAP,2026-12-01,2026-12-03,2026-12-09,,Delayed,4654.43
-SHP-2026-0121,Paraguay,Asuncion,Brazil,Uruguaiana,10,Road,EXW,2026-11-10,2026-11-11,2026-11-13,2026-11-14,Delivered,3047.0
-SHP-2026-0122,Brazil,Sao Paulo,Chile,Santiago,8,Road,FCA,2026-08-15,2026-08-16,2026-08-22,2026-08-24,Delivered,3152.96
-SHP-2026-0123,Brazil,Campinas (VCP),China,Shanghai,5,Air,FCA,2026-10-08,2026-10-10,2026-10-13,2026-10-19,Delivered,12821.12
-SHP-2026-0124,USA,Miami,Brazil,Sao Paulo (GRU),6,Air,DAP,2026-10-20,2026-10-20,2026-10-23,2026-10-23,Delivered,15191.26
-SHP-2026-0125,China,Shenzhen,Brazil,Santos,1,Sea,DAP,2026-11-05,2026-11-06,2026-12-12,,In Transit,2436.68
-SHP-2026-0126,Brazil,Sao Paulo,Chile,Santiago,8,Road,FCA,2026-12-06,2026-12-06,2026-12-14,,In Transit,3323.09
-SHP-2026-0127,Paraguay,Asuncion,Brazil,Uruguaiana,9,Road,DAP,2026-10-15,2026-10-18,2026-10-18,2026-10-21,Delivered,2550.54
-SHP-2026-0128,China,Shanghai,Brazil,Itajai,4,Sea,CIF,2026-11-15,2026-11-16,2026-12-22,,In Transit,4690.79
-SHP-2026-0129,Brazil,Uruguaiana,Paraguay,Asuncion,10,Road,FCA,2026-09-25,2026-09-27,2026-09-29,2026-10-02,Delivered,2261.72
-SHP-2026-0130,Brazil,Santos,USA,Houston,4,Sea,FOB,2026-12-02,2026-12-03,2026-12-24,,Exception,4986.34
-SHP-2026-0131,USA,Houston,Brazil,Santos,3,Sea,CIF,2026-08-07,2026-08-09,2026-08-27,2026-08-29,Delivered,5325.53
-SHP-2026-0132,Brazil,Paranagua,Argentina,Buenos Aires,2,Sea,FCA,2026-11-24,2026-11-25,2026-12-01,,Delayed,6673.35
-SHP-2026-0133,Paraguay,Asuncion,Brazil,Sao Paulo,8,Road,EXW,2026-08-04,2026-08-05,2026-08-07,2026-08-10,Delivered,2785.36
-SHP-2026-0134,Brazil,Campinas (VCP),USA,Miami,7,Air,DAP,2026-07-15,2026-07-16,2026-07-19,2026-07-21,Delivered,11063.41
-SHP-2026-0135,Chile,Santiago,Brazil,Sao Paulo (GRU),5,Air,DDP,2026-07-30,2026-07-31,2026-08-03,2026-08-04,Delivered,6732.82
-SHP-2026-0136,USA,Miami,Brazil,Campinas (VCP),7,Air,CPT,2026-12-01,2026-12-02,2026-12-05,2026-12-07,Delivered,4564.25
+SHP-2026-0120,Brazil,Itajai,Argentina,Buenos Aires,3,Sea,EXW,2026-12-01,2026-12-03,2026-12-09,2026-12-10,Delivered,8840.34
+SHP-2026-0121,Brazil,Sao Paulo (GRU),Germany,Frankfurt,7,Air,DAP,2026-11-20,2026-11-21,2026-11-25,2026-11-29,Delivered,11169.77
+SHP-2026-0122,Netherlands,Rotterdam,Brazil,Rio de Janeiro,2,Sea,FOB,2026-07-16,2026-07-16,2026-08-09,2026-08-09,Delivered,9077.95
+SHP-2026-0123,Brazil,Rio de Janeiro,Argentina,Buenos Aires,3,Sea,EXW,2026-12-09,2026-12-10,2026-12-14,,In Transit,3915.5
+SHP-2026-0124,Germany,Hamburg,Brazil,Paranagua,1,Sea,DAP,2026-10-20,2026-10-23,2026-11-15,2026-11-17,Delivered,2408.45
+SHP-2026-0125,Brazil,Uruguaiana,Chile,Santiago,8,Road,EXW,2026-10-06,2026-10-08,2026-10-13,2026-10-14,Delivered,4534.92
+SHP-2026-0126,Brazil,Foz do Iguacu,Uruguay,Montevideo,9,Road,CPT,2026-11-24,2026-11-27,2026-11-28,2026-11-28,Delivered,3424.26
+SHP-2026-0127,China,Shenzhen,Brazil,Paranagua,4,Sea,FOB,2026-09-20,2026-09-20,2026-10-28,2026-10-30,Delivered,3587.51
+SHP-2026-0128,Chile,Santiago,Brazil,Uruguaiana,9,Road,EXW,2026-11-24,2026-11-25,2026-12-02,2026-12-03,Delivered,4220.32
+SHP-2026-0129,Brazil,Itajai,Argentina,Buenos Aires,1,Sea,FCA,2026-09-17,2026-09-17,2026-09-24,2026-09-24,Delivered,5118.54
+SHP-2026-0130,Brazil,Santos,Germany,Hamburg,3,Sea,EXW,2026-10-20,2026-10-22,2026-11-15,2026-11-15,Delivered,3870.68
+SHP-2026-0131,Germany,Hamburg,Brazil,Rio de Janeiro,2,Sea,EXW,2026-12-01,2026-12-01,2026-12-26,,In Transit,6575.48
+SHP-2026-0132,Argentina,Buenos Aires,Brazil,Paranagua,3,Sea,FCA,2026-11-24,2026-11-25,2026-12-01,,Delayed,6673.35
+SHP-2026-0133,Paraguay,Asuncion,Brazil,Sao Paulo,8,Road,EXW,2026-08-04,2026-08-05,2026-08-07,2026-08-09,Delivered,2785.36
+SHP-2026-0134,Brazil,Campinas (VCP),USA,Miami,7,Air,DAP,2026-07-15,2026-07-16,2026-07-19,2026-07-20,Delivered,11063.41
+SHP-2026-0135,Chile,Santiago,Brazil,Sao Paulo (GRU),5,Air,DDP,2026-07-30,2026-07-31,2026-08-03,2026-08-03,Delivered,6732.82
+SHP-2026-0136,USA,Miami,Brazil,Campinas (VCP),7,Air,CPT,2026-12-01,2026-12-02,2026-12-05,2026-12-06,Delivered,4564.25
 SHP-2026-0137,Brazil,Campinas (VCP),USA,Miami,6,Air,CPT,2026-12-08,2026-12-08,2026-12-11,2026-12-11,Delivered,16934.82
 SHP-2026-0138,Chile,Santiago,Brazil,Campinas (VCP),5,Air,CPT,2026-09-21,2026-09-21,2026-09-24,2026-09-25,Delivered,8710.3
-SHP-2026-0139,Brazil,Santos,Spain,Valencia,3,Sea,FCA,2026-08-29,2026-08-30,2026-09-19,2026-10-03,Delivered,6396.68
+SHP-2026-0139,Brazil,Santos,Spain,Valencia,3,Sea,FCA,2026-08-29,2026-08-30,2026-09-19,2026-10-02,Delivered,6396.68
 SHP-2026-0140,China,Shenzhen,Brazil,Itajai,1,Sea,CIF,2026-11-12,2026-11-12,2026-12-17,,In Transit,5020.44
-SHP-2026-0141,Uruguay,Montevideo,Brazil,Uruguaiana,8,Road,FCA,2026-11-23,2026-11-26,2026-11-27,2026-11-30,Delivered,4621.75
+SHP-2026-0141,Uruguay,Montevideo,Brazil,Uruguaiana,8,Road,FCA,2026-11-23,2026-11-26,2026-11-27,2026-11-27,Delivered,4621.75
 SHP-2026-0142,China,Shanghai,Brazil,Santos,4,Sea,DAP,2026-11-14,2026-11-14,2026-12-17,,Exception,5321.37
 SHP-2026-0143,Argentina,Buenos Aires,Brazil,Uruguaiana,9,Road,FCA,2026-11-13,2026-11-13,2026-11-17,2026-11-17,Delivered,4607.46
-SHP-2026-0144,Brazil,Paranagua,Germany,Hamburg,4,Sea,CIF,2026-09-09,2026-09-10,2026-10-02,2026-10-04,Delivered,6395.8
+SHP-2026-0144,Brazil,Paranagua,Germany,Hamburg,4,Sea,CIF,2026-09-09,2026-09-10,2026-10-02,2026-10-03,Delivered,6395.8
 SHP-2026-0145,Netherlands,Rotterdam,Brazil,Itajai,4,Sea,DAP,2026-08-28,2026-08-28,2026-09-22,2026-09-23,Delivered,8179.31
 SHP-2026-0146,Argentina,Buenos Aires,Brazil,Itajai,3,Sea,DAP,2026-11-10,2026-11-10,2026-11-18,2026-11-23,Delivered,7428.18
-SHP-2026-0147,Brazil,Paranagua,Argentina,Buenos Aires,3,Sea,DAP,2026-08-22,2026-08-25,2026-08-29,2026-09-01,Delivered,6621.58
+SHP-2026-0147,Brazil,Paranagua,Argentina,Buenos Aires,3,Sea,DAP,2026-08-22,2026-08-25,2026-08-29,2026-08-29,Delivered,6621.58
 SHP-2026-0148,Netherlands,Rotterdam,Brazil,Itajai,2,Sea,FOB,2026-12-02,2026-12-02,2026-12-24,,In Transit,6796.62
 SHP-2026-0149,Brazil,Sao Paulo (GRU),Chile,Santiago,7,Air,DAP,2026-11-28,2026-11-28,2026-12-01,2026-12-02,Delivered,2941.16
-SHP-2026-0150,Brazil,Campinas (VCP),China,Shanghai,5,Air,CPT,2026-11-05,2026-11-08,2026-11-10,2026-11-13,Delivered,12551.96
+SHP-2026-0150,Brazil,Campinas (VCP),China,Shanghai,5,Air,CPT,2026-11-05,2026-11-08,2026-11-10,2026-11-10,Delivered,12551.96
 SHP-2026-0151,Germany,Frankfurt,Brazil,Campinas (VCP),6,Air,EXW,2026-08-21,2026-08-21,2026-08-25,2026-08-26,Delivered,8143.34
-SHP-2026-0152,Brazil,Sao Paulo,Uruguay,Montevideo,10,Road,FCA,2026-10-21,2026-10-22,2026-10-25,2026-10-27,Delivered,2170.83
-SHP-2026-0153,Paraguay,Asuncion,Brazil,Uruguaiana,8,Road,FCA,2026-08-29,2026-08-30,2026-09-02,2026-09-03,Delivered,4179.72
-SHP-2026-0154,Brazil,Rio de Janeiro,China,Shenzhen,4,Sea,FCA,2026-10-18,2026-10-19,2026-11-26,2026-11-27,Delivered,4186.28
-SHP-2026-0155,USA,Miami,Brazil,Sao Paulo (GRU),6,Air,CPT,2026-12-02,2026-12-03,2026-12-05,2026-12-06,Delivered,7501.21
+SHP-2026-0152,Brazil,Sao Paulo,Uruguay,Montevideo,10,Road,FCA,2026-10-21,2026-10-22,2026-10-25,2026-10-26,Delivered,2170.83
+SHP-2026-0153,Paraguay,Asuncion,Brazil,Uruguaiana,8,Road,FCA,2026-08-29,2026-08-30,2026-09-02,2026-09-02,Delivered,4179.72
+SHP-2026-0154,Brazil,Rio de Janeiro,China,Shenzhen,4,Sea,FCA,2026-10-18,2026-10-19,2026-11-26,2026-11-26,Delivered,4186.28
+SHP-2026-0155,USA,Miami,Brazil,Sao Paulo (GRU),6,Air,CPT,2026-12-02,2026-12-03,2026-12-05,2026-12-05,Delivered,7501.21
 SHP-2026-0156,Brazil,Uruguaiana,Paraguay,Asuncion,10,Road,CPT,2026-09-22,2026-09-22,2026-09-26,2026-09-26,Delivered,2340.55
 SHP-2026-0157,USA,Houston,Brazil,Paranagua,4,Sea,FOB,2026-11-17,2026-11-17,2026-12-06,,Delayed,5717.95
-SHP-2026-0158,Chile,Santiago,Brazil,Sao Paulo,10,Road,FCA,2026-11-11,2026-11-12,2026-11-18,2026-11-22,Delivered,2066.41
+SHP-2026-0158,Chile,Santiago,Brazil,Sao Paulo,10,Road,FCA,2026-11-11,2026-11-12,2026-11-18,2026-11-21,Delivered,2066.41
 SHP-2026-0159,Uruguay,Montevideo,Brazil,Uruguaiana,9,Road,EXW,2026-10-16,2026-10-16,2026-10-20,2026-10-20,Delivered,3324.37
 SHP-2026-0160,Germany,Frankfurt,Brazil,Sao Paulo (GRU),7,Air,FCA,2026-08-11,2026-08-11,2026-08-15,2026-08-15,Delivered,12466.32
 SHP-2026-0161,Brazil,Santos,Netherlands,Rotterdam,2,Sea,FOB,2026-11-15,2026-11-15,2026-12-10,,Delayed,4668.19
-SHP-2026-0162,Brazil,Itajai,USA,Houston,2,Sea,FOB,2026-09-27,2026-09-29,2026-10-18,2026-10-22,Delivered,3894.06
+SHP-2026-0162,Brazil,Itajai,USA,Houston,2,Sea,FOB,2026-09-27,2026-09-29,2026-10-18,2026-10-20,Delivered,3894.06
 SHP-2026-0163,Spain,Valencia,Brazil,Rio de Janeiro,2,Sea,CIF,2026-12-02,2026-12-05,2026-12-18,,In Transit,8395.61
 SHP-2026-0164,Brazil,Rio de Janeiro,Argentina,Buenos Aires,2,Sea,CIF,2026-09-19,2026-09-19,2026-09-28,2026-09-28,Delivered,7990.01
 SHP-2026-0165,Brazil,Campinas (VCP),USA,Miami,7,Air,FCA,2026-07-08,2026-07-08,2026-07-11,2026-07-15,Delivered,15101.34
@@ -169,53 +169,53 @@ SHP-2026-0167,Argentina,Buenos Aires,Brazil,Itajai,1,Sea,CIF,2026-09-14,2026-09-
 SHP-2026-0168,Germany,Hamburg,Brazil,Santos,2,Sea,FCA,2026-11-18,2026-11-19,2026-12-15,,In Transit,9098.08
 SHP-2026-0169,China,Shanghai,Brazil,Sao Paulo (GRU),7,Air,CPT,2026-10-15,2026-10-15,2026-10-20,2026-10-24,Delivered,11040.29
 SHP-2026-0170,Brazil,Sao Paulo (GRU),China,Shanghai,5,Air,DAP,2026-12-08,2026-12-09,2026-12-13,,In Transit,15666.51
-SHP-2026-0171,Brazil,Paranagua,USA,Los Angeles,3,Sea,FCA,2026-08-01,2026-08-03,2026-09-03,2026-09-06,Delivered,3518.93
-SHP-2026-0172,Brazil,Sao Paulo (GRU),Germany,Frankfurt,7,Air,CPT,2026-08-14,2026-08-15,2026-08-19,2026-08-20,Delivered,17037.65
+SHP-2026-0171,Brazil,Paranagua,USA,Los Angeles,3,Sea,FCA,2026-08-01,2026-08-03,2026-09-03,2026-09-04,Delivered,3518.93
+SHP-2026-0172,Brazil,Sao Paulo (GRU),Germany,Frankfurt,7,Air,CPT,2026-08-14,2026-08-15,2026-08-19,2026-08-19,Delivered,17037.65
 SHP-2026-0173,Chile,Santiago,Brazil,Uruguaiana,10,Road,FCA,2026-11-16,2026-11-16,2026-11-23,2026-11-23,Delivered,2003.63
 SHP-2026-0174,Chile,Santiago,Brazil,Foz do Iguacu,9,Road,EXW,2026-11-26,2026-11-26,2026-12-03,2026-12-04,Delivered,2168.11
-SHP-2026-0175,Brazil,Sao Paulo,Chile,Santiago,8,Road,FCA,2026-10-30,2026-11-01,2026-11-06,2026-11-09,Delivered,1575.55
+SHP-2026-0175,Brazil,Sao Paulo,Chile,Santiago,8,Road,FCA,2026-10-30,2026-11-01,2026-11-06,2026-11-07,Delivered,1575.55
 SHP-2026-0176,Brazil,Sao Paulo (GRU),Chile,Santiago,6,Air,DDP,2026-11-26,2026-11-26,2026-11-30,2026-11-30,Delivered,7277.15
-SHP-2026-0177,Uruguay,Montevideo,Brazil,Sao Paulo,9,Road,CPT,2026-10-05,2026-10-06,2026-10-09,2026-10-11,Delivered,2488.43
+SHP-2026-0177,Uruguay,Montevideo,Brazil,Sao Paulo,9,Road,CPT,2026-10-05,2026-10-06,2026-10-09,2026-10-10,Delivered,2488.43
 SHP-2026-0178,Brazil,Itajai,USA,Los Angeles,1,Sea,DAP,2026-11-20,2026-11-20,2026-12-22,,In Transit,7090.42
-SHP-2026-0179,Brazil,Rio de Janeiro,Netherlands,Rotterdam,2,Sea,DAP,2026-07-27,2026-07-30,2026-08-17,2026-08-20,Delivered,5059.99
-SHP-2026-0180,Argentina,Buenos Aires,Brazil,Itajai,4,Sea,CIF,2026-09-13,2026-09-14,2026-09-18,2026-09-21,Delivered,2666.4
-SHP-2026-0181,Uruguay,Montevideo,Brazil,Uruguaiana,10,Road,CPT,2026-10-03,2026-10-04,2026-10-08,2026-10-09,Delivered,1640.46
+SHP-2026-0179,Brazil,Rio de Janeiro,Netherlands,Rotterdam,2,Sea,DAP,2026-07-27,2026-07-30,2026-08-17,2026-08-17,Delivered,5059.99
+SHP-2026-0180,Argentina,Buenos Aires,Brazil,Itajai,4,Sea,CIF,2026-09-13,2026-09-14,2026-09-18,2026-09-20,Delivered,2666.4
+SHP-2026-0181,Uruguay,Montevideo,Brazil,Uruguaiana,10,Road,CPT,2026-10-03,2026-10-04,2026-10-08,2026-10-08,Delivered,1640.46
 SHP-2026-0182,China,Shanghai,Brazil,Itajai,4,Sea,FOB,2026-09-07,2026-09-07,2026-10-11,2026-10-13,Delivered,8408.41
-SHP-2026-0183,Brazil,Campinas (VCP),Chile,Santiago,5,Air,DDP,2026-09-06,2026-09-07,2026-09-10,2026-09-11,Delivered,7529.07
+SHP-2026-0183,Brazil,Campinas (VCP),Chile,Santiago,5,Air,DDP,2026-09-06,2026-09-07,2026-09-10,2026-09-10,Delivered,7529.07
 SHP-2026-0184,Brazil,Rio de Janeiro,China,Shanghai,1,Sea,FOB,2026-09-26,2026-09-26,2026-10-30,2026-11-01,Delivered,5689.47
 SHP-2026-0185,Spain,Valencia,Brazil,Santos,3,Sea,CIF,2026-11-04,2026-11-04,2026-11-20,2026-11-29,Delivered,8399.76
-SHP-2026-0186,China,Shanghai,Brazil,Sao Paulo (GRU),7,Air,DAP,2026-09-25,2026-09-27,2026-10-01,2026-10-04,Delivered,16411.34
+SHP-2026-0186,China,Shanghai,Brazil,Sao Paulo (GRU),7,Air,DAP,2026-09-25,2026-09-27,2026-10-01,2026-10-02,Delivered,16411.34
 SHP-2026-0187,Spain,Valencia,Brazil,Itajai,3,Sea,EXW,2026-11-30,2026-11-30,2026-12-21,,In Transit,8433.49
 SHP-2026-0188,USA,Houston,Brazil,Rio de Janeiro,2,Sea,DAP,2026-11-28,2026-11-28,2026-12-21,,In Transit,5022.96
 SHP-2026-0189,USA,Houston,Brazil,Rio de Janeiro,2,Sea,EXW,2026-11-13,2026-11-13,2026-12-05,,Delayed,5425.01
-SHP-2026-0190,Brazil,Itajai,USA,Houston,3,Sea,FCA,2026-10-12,2026-10-13,2026-11-01,2026-11-20,Delivered,2213.31
+SHP-2026-0190,Brazil,Itajai,USA,Houston,3,Sea,FCA,2026-10-12,2026-10-13,2026-11-01,2026-11-19,Delivered,2213.31
 SHP-2026-0191,Brazil,Rio de Janeiro,Netherlands,Rotterdam,2,Sea,CIF,2026-08-29,2026-08-29,2026-09-20,2026-10-08,Delivered,4361.25
-SHP-2026-0192,Brazil,Uruguaiana,Chile,Santiago,8,Road,EXW,2026-10-31,2026-11-01,2026-11-08,2026-11-09,Delivered,3195.27
-SHP-2026-0193,China,Shanghai,Brazil,Campinas (VCP),5,Air,FCA,2026-12-01,2026-12-02,2026-12-06,2026-12-07,Delivered,3792.36
-SHP-2026-0194,Uruguay,Montevideo,Brazil,Uruguaiana,9,Road,DAP,2026-11-25,2026-11-28,2026-11-29,2026-12-02,Delivered,1864.58
+SHP-2026-0192,Brazil,Uruguaiana,Chile,Santiago,8,Road,EXW,2026-10-31,2026-11-01,2026-11-08,2026-11-08,Delivered,3195.27
+SHP-2026-0193,China,Shanghai,Brazil,Campinas (VCP),5,Air,FCA,2026-12-01,2026-12-02,2026-12-06,2026-12-06,Delivered,3792.36
+SHP-2026-0194,Uruguay,Montevideo,Brazil,Uruguaiana,9,Road,DAP,2026-11-25,2026-11-28,2026-11-29,2026-11-29,Delivered,1864.58
 SHP-2026-0195,China,Shanghai,Brazil,Santos,3,Sea,FCA,2026-11-30,2026-12-03,2027-01-06,,In Transit,4727.95
 SHP-2026-0196,Netherlands,Rotterdam,Brazil,Itajai,1,Sea,FOB,2026-09-05,2026-09-05,2026-09-28,2026-09-28,Delivered,3976.84
 SHP-2026-0197,Brazil,Rio de Janeiro,Germany,Hamburg,2,Sea,FOB,2026-08-11,2026-08-11,2026-09-07,2026-09-07,Delivered,6971.58
 SHP-2026-0198,Spain,Valencia,Brazil,Itajai,2,Sea,EXW,2026-12-05,2026-12-08,2026-12-24,,In Transit,4573.65
-SHP-2026-0199,USA,Houston,Brazil,Paranagua,2,Sea,EXW,2026-08-21,2026-08-22,2026-09-10,2026-09-11,Delivered,4669.19
+SHP-2026-0199,USA,Houston,Brazil,Paranagua,2,Sea,EXW,2026-08-21,2026-08-22,2026-09-10,2026-09-10,Delivered,4669.19
 SHP-2026-0200,Argentina,Buenos Aires,Brazil,Foz do Iguacu,10,Road,CPT,2026-09-27,2026-09-27,2026-10-01,2026-10-03,Delivered,1345.97
 SHP-2026-0201,Argentina,Buenos Aires,Brazil,Uruguaiana,8,Road,DAP,2026-10-29,2026-10-29,2026-11-03,2026-11-03,Delivered,953.15
 SHP-2026-0202,Germany,Frankfurt,Brazil,Campinas (VCP),5,Air,FCA,2026-12-09,2026-12-09,2026-12-13,,In Transit,16015.12
-SHP-2026-0203,Brazil,Paranagua,China,Shenzhen,4,Sea,FOB,2026-10-29,2026-10-30,2026-12-05,2026-12-08,Delivered,5242.42
+SHP-2026-0203,Brazil,Paranagua,China,Shenzhen,4,Sea,FOB,2026-10-29,2026-10-30,2026-12-05,2026-12-07,Delivered,5242.42
 SHP-2026-0204,Paraguay,Asuncion,Brazil,Sao Paulo,10,Road,EXW,2026-08-05,2026-08-05,2026-08-09,2026-08-09,Delivered,4530.56
 SHP-2026-0205,Brazil,Uruguaiana,Uruguay,Montevideo,8,Road,CPT,2026-09-26,2026-09-26,2026-10-01,2026-10-05,Delivered,1503.93
-SHP-2026-0206,Brazil,Santos,Argentina,Buenos Aires,4,Sea,FOB,2026-10-03,2026-10-04,2026-10-11,2026-10-14,Delivered,1833.4
-SHP-2026-0207,Brazil,Campinas (VCP),Chile,Santiago,5,Air,DAP,2026-07-23,2026-07-25,2026-07-27,2026-07-29,Delivered,8847.62
+SHP-2026-0206,Brazil,Santos,Argentina,Buenos Aires,4,Sea,FOB,2026-10-03,2026-10-04,2026-10-11,2026-10-13,Delivered,1833.4
+SHP-2026-0207,Brazil,Campinas (VCP),Chile,Santiago,5,Air,DAP,2026-07-23,2026-07-25,2026-07-27,2026-07-27,Delivered,8847.62
 SHP-2026-0208,Germany,Frankfurt,Brazil,Sao Paulo (GRU),6,Air,CPT,2026-10-07,2026-10-07,2026-10-11,2026-10-11,Delivered,17716.3
 SHP-2026-0209,Chile,Santiago,Brazil,Campinas (VCP),7,Air,CPT,2026-10-20,2026-10-20,2026-10-23,2026-10-23,Delivered,12987.86
-SHP-2026-0210,Uruguay,Montevideo,Brazil,Foz do Iguacu,8,Road,CPT,2026-12-01,2026-12-04,2026-12-06,2026-12-09,Delivered,4092.37
+SHP-2026-0210,Uruguay,Montevideo,Brazil,Foz do Iguacu,8,Road,CPT,2026-12-01,2026-12-04,2026-12-06,2026-12-06,Delivered,4092.37
 SHP-2026-0211,China,Shanghai,Brazil,Santos,3,Sea,EXW,2026-11-18,2026-11-19,2026-12-25,,In Transit,8818.45
-SHP-2026-0212,Chile,Santiago,Brazil,Sao Paulo (GRU),5,Air,DAP,2026-10-31,2026-11-01,2026-11-03,2026-11-04,Delivered,11676.59
-SHP-2026-0213,Chile,Santiago,Brazil,Campinas (VCP),7,Air,DDP,2026-12-03,2026-12-05,2026-12-07,2026-12-09,Delivered,17346.21
-SHP-2026-0214,Brazil,Itajai,Germany,Hamburg,3,Sea,EXW,2026-10-19,2026-10-20,2026-11-14,2026-11-18,Delivered,2683.36
+SHP-2026-0212,Chile,Santiago,Brazil,Sao Paulo (GRU),5,Air,DAP,2026-10-31,2026-11-01,2026-11-03,2026-11-03,Delivered,11676.59
+SHP-2026-0213,Chile,Santiago,Brazil,Campinas (VCP),7,Air,DDP,2026-12-03,2026-12-05,2026-12-07,2026-12-07,Delivered,17346.21
+SHP-2026-0214,Brazil,Itajai,Germany,Hamburg,3,Sea,EXW,2026-10-19,2026-10-20,2026-11-14,2026-11-17,Delivered,2683.36
 SHP-2026-0215,Brazil,Itajai,China,Shanghai,1,Sea,EXW,2026-09-06,2026-09-06,2026-10-12,2026-10-14,Delivered,5548.4
-SHP-2026-0216,China,Shenzhen,Brazil,Rio de Janeiro,2,Sea,FOB,2026-10-18,2026-10-20,2026-11-22,2026-12-10,Delivered,6778.52
-SHP-2026-0217,Spain,Valencia,Brazil,Paranagua,1,Sea,FOB,2026-11-04,2026-11-06,2026-11-23,2026-11-26,Delivered,1930.06
-SHP-2026-0218,Brazil,Itajai,China,Shenzhen,1,Sea,FCA,2026-09-16,2026-09-17,2026-10-22,2026-10-23,Delivered,5449.71
+SHP-2026-0216,China,Shenzhen,Brazil,Rio de Janeiro,2,Sea,FOB,2026-10-18,2026-10-20,2026-11-22,2026-12-08,Delivered,6778.52
+SHP-2026-0217,Spain,Valencia,Brazil,Paranagua,1,Sea,FOB,2026-11-04,2026-11-06,2026-11-23,2026-11-24,Delivered,1930.06
+SHP-2026-0218,Brazil,Itajai,China,Shenzhen,1,Sea,FCA,2026-09-16,2026-09-17,2026-10-22,2026-10-22,Delivered,5449.71
 SHP-2026-0219,Netherlands,Rotterdam,Brazil,Santos,3,Sea,EXW,2026-12-06,2026-12-07,2026-12-26,,In Transit,7561.88
 SHP-2026-0220,Brazil,Sao Paulo (GRU),USA,Miami,6,Air,CPT,2026-10-05,2026-10-05,2026-10-09,2026-10-09,Delivered,6610.45
