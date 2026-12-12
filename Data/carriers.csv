@@ -1,0 +1,11 @@
+carrier_id,carrier_name,modal
+1,Atlantic Blue Lines,Sea
+2,Oceanic Cargo Lines,Sea
+3,Pacific Star Shipping,Sea
+4,Meridian Container Line,Sea
+5,SkyBridge Cargo,Air
+6,AeroFreight Express,Air
+7,Global Air Cargo,Air
+8,TransAndes Logistics,Road
+9,RodoSul Transportes,Road
+10,Continental Road Freight,Road

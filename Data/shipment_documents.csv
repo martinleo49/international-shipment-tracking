@@ -1,0 +1,723 @@
+document_id,shipment_id,document_type,doc_status
+1,SHP-2026-0001,Commercial Invoice,Received
+2,SHP-2026-0001,Air Waybill,Pending
+3,SHP-2026-0001,Packing List,Received
+4,SHP-2026-0001,Certificate of Origin,Received
+5,SHP-2026-0002,Commercial Invoice,Received
+6,SHP-2026-0002,Bill of Lading,Received
+7,SHP-2026-0002,Packing List,Received
+8,SHP-2026-0003,Commercial Invoice,Received
+9,SHP-2026-0003,Bill of Lading,Received
+10,SHP-2026-0003,Packing List,Received
+11,SHP-2026-0004,Commercial Invoice,Received
+12,SHP-2026-0004,CMR,Received
+13,SHP-2026-0004,Packing List,Received
+14,SHP-2026-0005,Commercial Invoice,Received
+15,SHP-2026-0005,Bill of Lading,Received
+16,SHP-2026-0005,Packing List,Received
+17,SHP-2026-0006,Commercial Invoice,Received
+18,SHP-2026-0006,Bill of Lading,Received
+19,SHP-2026-0006,Packing List,Received
+20,SHP-2026-0006,Certificate of Origin,Received
+21,SHP-2026-0007,Commercial Invoice,Received
+22,SHP-2026-0007,Air Waybill,Received
+23,SHP-2026-0007,Packing List,Received
+24,SHP-2026-0007,Certificate of Origin,Received
+25,SHP-2026-0008,Commercial Invoice,Received
+26,SHP-2026-0008,Bill of Lading,Received
+27,SHP-2026-0008,Packing List,Pending
+28,SHP-2026-0008,Certificate of Origin,Received
+29,SHP-2026-0009,Commercial Invoice,Received
+30,SHP-2026-0009,CMR,Received
+31,SHP-2026-0009,Packing List,Received
+32,SHP-2026-0010,Commercial Invoice,Received
+33,SHP-2026-0010,Bill of Lading,Received
+34,SHP-2026-0010,Packing List,Received
+35,SHP-2026-0011,Commercial Invoice,Received
+36,SHP-2026-0011,Air Waybill,Received
+37,SHP-2026-0011,Packing List,Received
+38,SHP-2026-0012,Commercial Invoice,Received
+39,SHP-2026-0012,CMR,Received
+40,SHP-2026-0012,Packing List,Received
+41,SHP-2026-0013,Commercial Invoice,Received
+42,SHP-2026-0013,CMR,Received
+43,SHP-2026-0013,Packing List,Received
+44,SHP-2026-0014,Commercial Invoice,Received
+45,SHP-2026-0014,Bill of Lading,Pending
+46,SHP-2026-0014,Packing List,Received
+47,SHP-2026-0015,Commercial Invoice,Received
+48,SHP-2026-0015,Bill of Lading,Received
+49,SHP-2026-0015,Packing List,Pending
+50,SHP-2026-0016,Commercial Invoice,Received
+51,SHP-2026-0016,Air Waybill,Received
+52,SHP-2026-0016,Packing List,Pending
+53,SHP-2026-0017,Commercial Invoice,Received
+54,SHP-2026-0017,CMR,Received
+55,SHP-2026-0017,Packing List,Received
+56,SHP-2026-0017,Certificate of Origin,Received
+57,SHP-2026-0018,Commercial Invoice,Received
+58,SHP-2026-0018,Bill of Lading,Received
+59,SHP-2026-0018,Packing List,Received
+60,SHP-2026-0018,Certificate of Origin,Received
+61,SHP-2026-0019,Commercial Invoice,Received
+62,SHP-2026-0019,Bill of Lading,Pending
+63,SHP-2026-0019,Packing List,Received
+64,SHP-2026-0020,Commercial Invoice,Received
+65,SHP-2026-0020,Bill of Lading,Received
+66,SHP-2026-0020,Packing List,Received
+67,SHP-2026-0021,Commercial Invoice,Received
+68,SHP-2026-0021,Air Waybill,Received
+69,SHP-2026-0021,Packing List,Received
+70,SHP-2026-0022,Commercial Invoice,Pending
+71,SHP-2026-0022,Bill of Lading,Received
+72,SHP-2026-0022,Packing List,Received
+73,SHP-2026-0023,Commercial Invoice,Received
+74,SHP-2026-0023,Bill of Lading,Received
+75,SHP-2026-0023,Packing List,Pending
+76,SHP-2026-0024,Commercial Invoice,Received
+77,SHP-2026-0024,Bill of Lading,Received
+78,SHP-2026-0024,Packing List,Received
+79,SHP-2026-0025,Commercial Invoice,Received
+80,SHP-2026-0025,Bill of Lading,Received
+81,SHP-2026-0025,Packing List,Received
+82,SHP-2026-0026,Commercial Invoice,Received
+83,SHP-2026-0026,CMR,Received
+84,SHP-2026-0026,Packing List,Received
+85,SHP-2026-0027,Commercial Invoice,Received
+86,SHP-2026-0027,Air Waybill,Received
+87,SHP-2026-0027,Packing List,Received
+88,SHP-2026-0028,Commercial Invoice,Received
+89,SHP-2026-0028,CMR,Received
+90,SHP-2026-0028,Packing List,Pending
+91,SHP-2026-0029,Commercial Invoice,Received
+92,SHP-2026-0029,CMR,Received
+93,SHP-2026-0029,Packing List,Received
+94,SHP-2026-0029,Certificate of Origin,Received
+95,SHP-2026-0030,Commercial Invoice,Received
+96,SHP-2026-0030,Bill of Lading,Received
+97,SHP-2026-0030,Packing List,Received
+98,SHP-2026-0031,Commercial Invoice,Pending
+99,SHP-2026-0031,Bill of Lading,Received
+100,SHP-2026-0031,Packing List,Received
+101,SHP-2026-0031,Certificate of Origin,Received
+102,SHP-2026-0032,Commercial Invoice,Received
+103,SHP-2026-0032,Air Waybill,Received
+104,SHP-2026-0032,Packing List,Received
+105,SHP-2026-0033,Commercial Invoice,Received
+106,SHP-2026-0033,Bill of Lading,Received
+107,SHP-2026-0033,Packing List,Received
+108,SHP-2026-0034,Commercial Invoice,Received
+109,SHP-2026-0034,CMR,Received
+110,SHP-2026-0034,Packing List,Received
+111,SHP-2026-0034,Certificate of Origin,Received
+112,SHP-2026-0035,Commercial Invoice,Received
+113,SHP-2026-0035,Bill of Lading,Received
+114,SHP-2026-0035,Packing List,Received
+115,SHP-2026-0036,Commercial Invoice,Received
+116,SHP-2026-0036,Bill of Lading,Received
+117,SHP-2026-0036,Packing List,Received
+118,SHP-2026-0037,Commercial Invoice,Received
+119,SHP-2026-0037,Bill of Lading,Received
+120,SHP-2026-0037,Packing List,Received
+121,SHP-2026-0037,Certificate of Origin,Pending
+122,SHP-2026-0038,Commercial Invoice,Received
+123,SHP-2026-0038,Bill of Lading,Received
+124,SHP-2026-0038,Packing List,Received
+125,SHP-2026-0038,Certificate of Origin,Received
+126,SHP-2026-0039,Commercial Invoice,Received
+127,SHP-2026-0039,Bill of Lading,Received
+128,SHP-2026-0039,Packing List,Received
+129,SHP-2026-0040,Commercial Invoice,Received
+130,SHP-2026-0040,Air Waybill,Received
+131,SHP-2026-0040,Packing List,Received
+132,SHP-2026-0040,Certificate of Origin,Received
+133,SHP-2026-0041,Commercial Invoice,Received
+134,SHP-2026-0041,Air Waybill,Received
+135,SHP-2026-0041,Packing List,Received
+136,SHP-2026-0042,Commercial Invoice,Received
+137,SHP-2026-0042,Bill of Lading,Received
+138,SHP-2026-0042,Packing List,Received
+139,SHP-2026-0042,Certificate of Origin,Pending
+140,SHP-2026-0043,Commercial Invoice,Received
+141,SHP-2026-0043,CMR,Received
+142,SHP-2026-0043,Packing List,Received
+143,SHP-2026-0044,Commercial Invoice,Received
+144,SHP-2026-0044,Bill of Lading,Received
+145,SHP-2026-0044,Packing List,Received
+146,SHP-2026-0045,Commercial Invoice,Pending
+147,SHP-2026-0045,Bill of Lading,Received
+148,SHP-2026-0045,Packing List,Received
+149,SHP-2026-0046,Commercial Invoice,Received
+150,SHP-2026-0046,Bill of Lading,Received
+151,SHP-2026-0046,Packing List,Received
+152,SHP-2026-0047,Commercial Invoice,Received
+153,SHP-2026-0047,Bill of Lading,Received
+154,SHP-2026-0047,Packing List,Received
+155,SHP-2026-0048,Commercial Invoice,Received
+156,SHP-2026-0048,Air Waybill,Received
+157,SHP-2026-0048,Packing List,Received
+158,SHP-2026-0049,Commercial Invoice,Received
+159,SHP-2026-0049,Bill of Lading,Received
+160,SHP-2026-0049,Packing List,Received
+161,SHP-2026-0050,Commercial Invoice,Received
+162,SHP-2026-0050,Air Waybill,Received
+163,SHP-2026-0050,Packing List,Pending
+164,SHP-2026-0050,Certificate of Origin,Received
+165,SHP-2026-0051,Commercial Invoice,Received
+166,SHP-2026-0051,Bill of Lading,Received
+167,SHP-2026-0051,Packing List,Received
+168,SHP-2026-0052,Commercial Invoice,Received
+169,SHP-2026-0052,Bill of Lading,Received
+170,SHP-2026-0052,Packing List,Received
+171,SHP-2026-0052,Certificate of Origin,Received
+172,SHP-2026-0053,Commercial Invoice,Received
+173,SHP-2026-0053,Bill of Lading,Received
+174,SHP-2026-0053,Packing List,Received
+175,SHP-2026-0054,Commercial Invoice,Received
+176,SHP-2026-0054,Bill of Lading,Received
+177,SHP-2026-0054,Packing List,Received
+178,SHP-2026-0055,Commercial Invoice,Received
+179,SHP-2026-0055,Bill of Lading,Received
+180,SHP-2026-0055,Packing List,Received
+181,SHP-2026-0056,Commercial Invoice,Received
+182,SHP-2026-0056,CMR,Received
+183,SHP-2026-0056,Packing List,Received
+184,SHP-2026-0056,Certificate of Origin,Received
+185,SHP-2026-0057,Commercial Invoice,Received
+186,SHP-2026-0057,Bill of Lading,Received
+187,SHP-2026-0057,Packing List,Pending
+188,SHP-2026-0058,Commercial Invoice,Received
+189,SHP-2026-0058,Air Waybill,Received
+190,SHP-2026-0058,Packing List,Received
+191,SHP-2026-0058,Certificate of Origin,Received
+192,SHP-2026-0059,Commercial Invoice,Received
+193,SHP-2026-0059,Bill of Lading,Received
+194,SHP-2026-0059,Packing List,Received
+195,SHP-2026-0060,Commercial Invoice,Received
+196,SHP-2026-0060,Bill of Lading,Pending
+197,SHP-2026-0060,Packing List,Received
+198,SHP-2026-0061,Commercial Invoice,Received
+199,SHP-2026-0061,Bill of Lading,Received
+200,SHP-2026-0061,Packing List,Received
+201,SHP-2026-0062,Commercial Invoice,Received
+202,SHP-2026-0062,CMR,Received
+203,SHP-2026-0062,Packing List,Received
+204,SHP-2026-0063,Commercial Invoice,Received
+205,SHP-2026-0063,Bill of Lading,Received
+206,SHP-2026-0063,Packing List,Received
+207,SHP-2026-0064,Commercial Invoice,Received
+208,SHP-2026-0064,CMR,Received
+209,SHP-2026-0064,Packing List,Received
+210,SHP-2026-0065,Commercial Invoice,Received
+211,SHP-2026-0065,Air Waybill,Received
+212,SHP-2026-0065,Packing List,Received
+213,SHP-2026-0066,Commercial Invoice,Received
+214,SHP-2026-0066,Air Waybill,Received
+215,SHP-2026-0066,Packing List,Received
+216,SHP-2026-0067,Commercial Invoice,Received
+217,SHP-2026-0067,Air Waybill,Received
+218,SHP-2026-0067,Packing List,Received
+219,SHP-2026-0068,Commercial Invoice,Pending
+220,SHP-2026-0068,Bill of Lading,Received
+221,SHP-2026-0068,Packing List,Received
+222,SHP-2026-0069,Commercial Invoice,Pending
+223,SHP-2026-0069,CMR,Received
+224,SHP-2026-0069,Packing List,Received
+225,SHP-2026-0069,Certificate of Origin,Received
+226,SHP-2026-0070,Commercial Invoice,Pending
+227,SHP-2026-0070,Air Waybill,Received
+228,SHP-2026-0070,Packing List,Received
+229,SHP-2026-0071,Commercial Invoice,Pending
+230,SHP-2026-0071,Bill of Lading,Received
+231,SHP-2026-0071,Packing List,Received
+232,SHP-2026-0071,Certificate of Origin,Received
+233,SHP-2026-0072,Commercial Invoice,Received
+234,SHP-2026-0072,Air Waybill,Received
+235,SHP-2026-0072,Packing List,Received
+236,SHP-2026-0073,Commercial Invoice,Received
+237,SHP-2026-0073,Bill of Lading,Received
+238,SHP-2026-0073,Packing List,Received
+239,SHP-2026-0074,Commercial Invoice,Received
+240,SHP-2026-0074,Air Waybill,Received
+241,SHP-2026-0074,Packing List,Received
+242,SHP-2026-0074,Certificate of Origin,Received
+243,SHP-2026-0075,Commercial Invoice,Received
+244,SHP-2026-0075,Bill of Lading,Received
+245,SHP-2026-0075,Packing List,Received
+246,SHP-2026-0075,Certificate of Origin,Received
+247,SHP-2026-0076,Commercial Invoice,Received
+248,SHP-2026-0076,Air Waybill,Received
+249,SHP-2026-0076,Packing List,Received
+250,SHP-2026-0077,Commercial Invoice,Received
+251,SHP-2026-0077,Bill of Lading,Received
+252,SHP-2026-0077,Packing List,Received
+253,SHP-2026-0077,Certificate of Origin,Received
+254,SHP-2026-0078,Commercial Invoice,Received
+255,SHP-2026-0078,Bill of Lading,Received
+256,SHP-2026-0078,Packing List,Received
+257,SHP-2026-0079,Commercial Invoice,Received
+258,SHP-2026-0079,CMR,Received
+259,SHP-2026-0079,Packing List,Received
+260,SHP-2026-0079,Certificate of Origin,Received
+261,SHP-2026-0080,Commercial Invoice,Received
+262,SHP-2026-0080,CMR,Received
+263,SHP-2026-0080,Packing List,Received
+264,SHP-2026-0081,Commercial Invoice,Received
+265,SHP-2026-0081,Bill of Lading,Received
+266,SHP-2026-0081,Packing List,Received
+267,SHP-2026-0082,Commercial Invoice,Received
+268,SHP-2026-0082,Bill of Lading,Received
+269,SHP-2026-0082,Packing List,Received
+270,SHP-2026-0083,Commercial Invoice,Received
+271,SHP-2026-0083,Air Waybill,Received
+272,SHP-2026-0083,Packing List,Received
+273,SHP-2026-0083,Certificate of Origin,Received
+274,SHP-2026-0084,Commercial Invoice,Received
+275,SHP-2026-0084,CMR,Received
+276,SHP-2026-0084,Packing List,Received
+277,SHP-2026-0085,Commercial Invoice,Received
+278,SHP-2026-0085,Bill of Lading,Received
+279,SHP-2026-0085,Packing List,Received
+280,SHP-2026-0086,Commercial Invoice,Pending
+281,SHP-2026-0086,Bill of Lading,Received
+282,SHP-2026-0086,Packing List,Received
+283,SHP-2026-0087,Commercial Invoice,Received
+284,SHP-2026-0087,Air Waybill,Received
+285,SHP-2026-0087,Packing List,Received
+286,SHP-2026-0088,Commercial Invoice,Received
+287,SHP-2026-0088,Bill of Lading,Received
+288,SHP-2026-0088,Packing List,Received
+289,SHP-2026-0088,Certificate of Origin,Pending
+290,SHP-2026-0089,Commercial Invoice,Received
+291,SHP-2026-0089,Bill of Lading,Received
+292,SHP-2026-0089,Packing List,Received
+293,SHP-2026-0089,Certificate of Origin,Received
+294,SHP-2026-0090,Commercial Invoice,Received
+295,SHP-2026-0090,Bill of Lading,Received
+296,SHP-2026-0090,Packing List,Received
+297,SHP-2026-0091,Commercial Invoice,Received
+298,SHP-2026-0091,Bill of Lading,Received
+299,SHP-2026-0091,Packing List,Received
+300,SHP-2026-0091,Certificate of Origin,Received
+301,SHP-2026-0092,Commercial Invoice,Received
+302,SHP-2026-0092,Bill of Lading,Received
+303,SHP-2026-0092,Packing List,Received
+304,SHP-2026-0092,Certificate of Origin,Received
+305,SHP-2026-0093,Commercial Invoice,Received
+306,SHP-2026-0093,Air Waybill,Received
+307,SHP-2026-0093,Packing List,Received
+308,SHP-2026-0094,Commercial Invoice,Received
+309,SHP-2026-0094,Air Waybill,Received
+310,SHP-2026-0094,Packing List,Received
+311,SHP-2026-0095,Commercial Invoice,Received
+312,SHP-2026-0095,Bill of Lading,Received
+313,SHP-2026-0095,Packing List,Received
+314,SHP-2026-0096,Commercial Invoice,Received
+315,SHP-2026-0096,Bill of Lading,Received
+316,SHP-2026-0096,Packing List,Received
+317,SHP-2026-0097,Commercial Invoice,Received
+318,SHP-2026-0097,Bill of Lading,Received
+319,SHP-2026-0097,Packing List,Received
+320,SHP-2026-0097,Certificate of Origin,Received
+321,SHP-2026-0098,Commercial Invoice,Received
+322,SHP-2026-0098,Bill of Lading,Received
+323,SHP-2026-0098,Packing List,Received
+324,SHP-2026-0099,Commercial Invoice,Received
+325,SHP-2026-0099,Bill of Lading,Pending
+326,SHP-2026-0099,Packing List,Received
+327,SHP-2026-0099,Certificate of Origin,Pending
+328,SHP-2026-0100,Commercial Invoice,Received
+329,SHP-2026-0100,Bill of Lading,Received
+330,SHP-2026-0100,Packing List,Received
+331,SHP-2026-0101,Commercial Invoice,Received
+332,SHP-2026-0101,Air Waybill,Pending
+333,SHP-2026-0101,Packing List,Received
+334,SHP-2026-0102,Commercial Invoice,Received
+335,SHP-2026-0102,Bill of Lading,Received
+336,SHP-2026-0102,Packing List,Received
+337,SHP-2026-0103,Commercial Invoice,Received
+338,SHP-2026-0103,Air Waybill,Received
+339,SHP-2026-0103,Packing List,Received
+340,SHP-2026-0104,Commercial Invoice,Received
+341,SHP-2026-0104,CMR,Received
+342,SHP-2026-0104,Packing List,Received
+343,SHP-2026-0104,Certificate of Origin,Received
+344,SHP-2026-0105,Commercial Invoice,Received
+345,SHP-2026-0105,Air Waybill,Received
+346,SHP-2026-0105,Packing List,Received
+347,SHP-2026-0106,Commercial Invoice,Received
+348,SHP-2026-0106,Bill of Lading,Received
+349,SHP-2026-0106,Packing List,Received
+350,SHP-2026-0107,Commercial Invoice,Received
+351,SHP-2026-0107,Bill of Lading,Pending
+352,SHP-2026-0107,Packing List,Received
+353,SHP-2026-0108,Commercial Invoice,Received
+354,SHP-2026-0108,Bill of Lading,Received
+355,SHP-2026-0108,Packing List,Received
+356,SHP-2026-0109,Commercial Invoice,Received
+357,SHP-2026-0109,Bill of Lading,Received
+358,SHP-2026-0109,Packing List,Received
+359,SHP-2026-0109,Certificate of Origin,Received
+360,SHP-2026-0110,Commercial Invoice,Received
+361,SHP-2026-0110,Bill of Lading,Received
+362,SHP-2026-0110,Packing List,Received
+363,SHP-2026-0111,Commercial Invoice,Received
+364,SHP-2026-0111,CMR,Received
+365,SHP-2026-0111,Packing List,Received
+366,SHP-2026-0112,Commercial Invoice,Received
+367,SHP-2026-0112,Air Waybill,Received
+368,SHP-2026-0112,Packing List,Received
+369,SHP-2026-0113,Commercial Invoice,Received
+370,SHP-2026-0113,Bill of Lading,Received
+371,SHP-2026-0113,Packing List,Received
+372,SHP-2026-0114,Commercial Invoice,Received
+373,SHP-2026-0114,Bill of Lading,Received
+374,SHP-2026-0114,Packing List,Received
+375,SHP-2026-0115,Commercial Invoice,Received
+376,SHP-2026-0115,Bill of Lading,Received
+377,SHP-2026-0115,Packing List,Received
+378,SHP-2026-0116,Commercial Invoice,Received
+379,SHP-2026-0116,Bill of Lading,Received
+380,SHP-2026-0116,Packing List,Received
+381,SHP-2026-0116,Certificate of Origin,Received
+382,SHP-2026-0117,Commercial Invoice,Received
+383,SHP-2026-0117,Bill of Lading,Received
+384,SHP-2026-0117,Packing List,Received
+385,SHP-2026-0118,Commercial Invoice,Received
+386,SHP-2026-0118,Air Waybill,Received
+387,SHP-2026-0118,Packing List,Received
+388,SHP-2026-0118,Certificate of Origin,Received
+389,SHP-2026-0119,Commercial Invoice,Received
+390,SHP-2026-0119,Bill of Lading,Received
+391,SHP-2026-0119,Packing List,Received
+392,SHP-2026-0120,Commercial Invoice,Received
+393,SHP-2026-0120,Bill of Lading,Pending
+394,SHP-2026-0120,Packing List,Received
+395,SHP-2026-0121,Commercial Invoice,Received
+396,SHP-2026-0121,CMR,Received
+397,SHP-2026-0121,Packing List,Received
+398,SHP-2026-0122,Commercial Invoice,Received
+399,SHP-2026-0122,CMR,Received
+400,SHP-2026-0122,Packing List,Received
+401,SHP-2026-0123,Commercial Invoice,Received
+402,SHP-2026-0123,Air Waybill,Received
+403,SHP-2026-0123,Packing List,Received
+404,SHP-2026-0123,Certificate of Origin,Received
+405,SHP-2026-0124,Commercial Invoice,Received
+406,SHP-2026-0124,Air Waybill,Received
+407,SHP-2026-0124,Packing List,Received
+408,SHP-2026-0125,Commercial Invoice,Received
+409,SHP-2026-0125,Bill of Lading,Received
+410,SHP-2026-0125,Packing List,Received
+411,SHP-2026-0126,Commercial Invoice,Received
+412,SHP-2026-0126,CMR,Pending
+413,SHP-2026-0126,Packing List,Received
+414,SHP-2026-0126,Certificate of Origin,Pending
+415,SHP-2026-0127,Commercial Invoice,Received
+416,SHP-2026-0127,CMR,Received
+417,SHP-2026-0127,Packing List,Received
+418,SHP-2026-0127,Certificate of Origin,Received
+419,SHP-2026-0128,Commercial Invoice,Received
+420,SHP-2026-0128,Bill of Lading,Pending
+421,SHP-2026-0128,Packing List,Received
+422,SHP-2026-0129,Commercial Invoice,Received
+423,SHP-2026-0129,CMR,Received
+424,SHP-2026-0129,Packing List,Received
+425,SHP-2026-0130,Commercial Invoice,Received
+426,SHP-2026-0130,Bill of Lading,Received
+427,SHP-2026-0130,Packing List,Pending
+428,SHP-2026-0130,Certificate of Origin,Pending
+429,SHP-2026-0131,Commercial Invoice,Received
+430,SHP-2026-0131,Bill of Lading,Received
+431,SHP-2026-0131,Packing List,Received
+432,SHP-2026-0132,Commercial Invoice,Received
+433,SHP-2026-0132,Bill of Lading,Received
+434,SHP-2026-0132,Packing List,Received
+435,SHP-2026-0133,Commercial Invoice,Received
+436,SHP-2026-0133,CMR,Received
+437,SHP-2026-0133,Packing List,Received
+438,SHP-2026-0134,Commercial Invoice,Received
+439,SHP-2026-0134,Air Waybill,Received
+440,SHP-2026-0134,Packing List,Received
+441,SHP-2026-0135,Commercial Invoice,Received
+442,SHP-2026-0135,Air Waybill,Received
+443,SHP-2026-0135,Packing List,Received
+444,SHP-2026-0136,Commercial Invoice,Received
+445,SHP-2026-0136,Air Waybill,Received
+446,SHP-2026-0136,Packing List,Received
+447,SHP-2026-0137,Commercial Invoice,Received
+448,SHP-2026-0137,Air Waybill,Received
+449,SHP-2026-0137,Packing List,Received
+450,SHP-2026-0138,Commercial Invoice,Received
+451,SHP-2026-0138,Air Waybill,Received
+452,SHP-2026-0138,Packing List,Received
+453,SHP-2026-0139,Commercial Invoice,Received
+454,SHP-2026-0139,Bill of Lading,Received
+455,SHP-2026-0139,Packing List,Received
+456,SHP-2026-0140,Commercial Invoice,Received
+457,SHP-2026-0140,Bill of Lading,Received
+458,SHP-2026-0140,Packing List,Received
+459,SHP-2026-0141,Commercial Invoice,Received
+460,SHP-2026-0141,CMR,Received
+461,SHP-2026-0141,Packing List,Received
+462,SHP-2026-0142,Commercial Invoice,Received
+463,SHP-2026-0142,Bill of Lading,Received
+464,SHP-2026-0142,Packing List,Received
+465,SHP-2026-0142,Certificate of Origin,Received
+466,SHP-2026-0143,Commercial Invoice,Received
+467,SHP-2026-0143,CMR,Received
+468,SHP-2026-0143,Packing List,Received
+469,SHP-2026-0144,Commercial Invoice,Received
+470,SHP-2026-0144,Bill of Lading,Received
+471,SHP-2026-0144,Packing List,Received
+472,SHP-2026-0144,Certificate of Origin,Received
+473,SHP-2026-0145,Commercial Invoice,Received
+474,SHP-2026-0145,Bill of Lading,Received
+475,SHP-2026-0145,Packing List,Received
+476,SHP-2026-0145,Certificate of Origin,Received
+477,SHP-2026-0146,Commercial Invoice,Received
+478,SHP-2026-0146,Bill of Lading,Received
+479,SHP-2026-0146,Packing List,Received
+480,SHP-2026-0147,Commercial Invoice,Received
+481,SHP-2026-0147,Bill of Lading,Received
+482,SHP-2026-0147,Packing List,Received
+483,SHP-2026-0148,Commercial Invoice,Received
+484,SHP-2026-0148,Bill of Lading,Received
+485,SHP-2026-0148,Packing List,Received
+486,SHP-2026-0149,Commercial Invoice,Received
+487,SHP-2026-0149,Air Waybill,Received
+488,SHP-2026-0149,Packing List,Received
+489,SHP-2026-0150,Commercial Invoice,Received
+490,SHP-2026-0150,Air Waybill,Received
+491,SHP-2026-0150,Packing List,Received
+492,SHP-2026-0151,Commercial Invoice,Received
+493,SHP-2026-0151,Air Waybill,Received
+494,SHP-2026-0151,Packing List,Received
+495,SHP-2026-0151,Certificate of Origin,Received
+496,SHP-2026-0152,Commercial Invoice,Received
+497,SHP-2026-0152,CMR,Received
+498,SHP-2026-0152,Packing List,Received
+499,SHP-2026-0152,Certificate of Origin,Received
+500,SHP-2026-0153,Commercial Invoice,Received
+501,SHP-2026-0153,CMR,Received
+502,SHP-2026-0153,Packing List,Received
+503,SHP-2026-0153,Certificate of Origin,Received
+504,SHP-2026-0154,Commercial Invoice,Received
+505,SHP-2026-0154,Bill of Lading,Received
+506,SHP-2026-0154,Packing List,Received
+507,SHP-2026-0154,Certificate of Origin,Received
+508,SHP-2026-0155,Commercial Invoice,Received
+509,SHP-2026-0155,Air Waybill,Received
+510,SHP-2026-0155,Packing List,Received
+511,SHP-2026-0156,Commercial Invoice,Received
+512,SHP-2026-0156,CMR,Received
+513,SHP-2026-0156,Packing List,Received
+514,SHP-2026-0157,Commercial Invoice,Received
+515,SHP-2026-0157,Bill of Lading,Received
+516,SHP-2026-0157,Packing List,Received
+517,SHP-2026-0157,Certificate of Origin,Received
+518,SHP-2026-0158,Commercial Invoice,Received
+519,SHP-2026-0158,CMR,Received
+520,SHP-2026-0158,Packing List,Received
+521,SHP-2026-0158,Certificate of Origin,Received
+522,SHP-2026-0159,Commercial Invoice,Received
+523,SHP-2026-0159,CMR,Received
+524,SHP-2026-0159,Packing List,Received
+525,SHP-2026-0160,Commercial Invoice,Received
+526,SHP-2026-0160,Air Waybill,Received
+527,SHP-2026-0160,Packing List,Received
+528,SHP-2026-0161,Commercial Invoice,Received
+529,SHP-2026-0161,Bill of Lading,Received
+530,SHP-2026-0161,Packing List,Received
+531,SHP-2026-0162,Commercial Invoice,Received
+532,SHP-2026-0162,Bill of Lading,Received
+533,SHP-2026-0162,Packing List,Received
+534,SHP-2026-0162,Certificate of Origin,Received
+535,SHP-2026-0163,Commercial Invoice,Received
+536,SHP-2026-0163,Bill of Lading,Received
+537,SHP-2026-0163,Packing List,Pending
+538,SHP-2026-0164,Commercial Invoice,Received
+539,SHP-2026-0164,Bill of Lading,Received
+540,SHP-2026-0164,Packing List,Received
+541,SHP-2026-0165,Commercial Invoice,Received
+542,SHP-2026-0165,Air Waybill,Received
+543,SHP-2026-0165,Packing List,Received
+544,SHP-2026-0165,Certificate of Origin,Received
+545,SHP-2026-0166,Commercial Invoice,Received
+546,SHP-2026-0166,Bill of Lading,Received
+547,SHP-2026-0166,Packing List,Received
+548,SHP-2026-0166,Certificate of Origin,Received
+549,SHP-2026-0167,Commercial Invoice,Received
+550,SHP-2026-0167,Bill of Lading,Received
+551,SHP-2026-0167,Packing List,Received
+552,SHP-2026-0168,Commercial Invoice,Received
+553,SHP-2026-0168,Bill of Lading,Received
+554,SHP-2026-0168,Packing List,Received
+555,SHP-2026-0169,Commercial Invoice,Received
+556,SHP-2026-0169,Air Waybill,Pending
+557,SHP-2026-0169,Packing List,Received
+558,SHP-2026-0169,Certificate of Origin,Received
+559,SHP-2026-0170,Commercial Invoice,Received
+560,SHP-2026-0170,Air Waybill,Received
+561,SHP-2026-0170,Packing List,Received
+562,SHP-2026-0171,Commercial Invoice,Received
+563,SHP-2026-0171,Bill of Lading,Received
+564,SHP-2026-0171,Packing List,Pending
+565,SHP-2026-0172,Commercial Invoice,Received
+566,SHP-2026-0172,Air Waybill,Received
+567,SHP-2026-0172,Packing List,Received
+568,SHP-2026-0173,Commercial Invoice,Received
+569,SHP-2026-0173,CMR,Received
+570,SHP-2026-0173,Packing List,Received
+571,SHP-2026-0174,Commercial Invoice,Received
+572,SHP-2026-0174,CMR,Received
+573,SHP-2026-0174,Packing List,Received
+574,SHP-2026-0175,Commercial Invoice,Received
+575,SHP-2026-0175,CMR,Received
+576,SHP-2026-0175,Packing List,Received
+577,SHP-2026-0176,Commercial Invoice,Received
+578,SHP-2026-0176,Air Waybill,Received
+579,SHP-2026-0176,Packing List,Received
+580,SHP-2026-0176,Certificate of Origin,Received
+581,SHP-2026-0177,Commercial Invoice,Received
+582,SHP-2026-0177,CMR,Received
+583,SHP-2026-0177,Packing List,Received
+584,SHP-2026-0178,Commercial Invoice,Pending
+585,SHP-2026-0178,Bill of Lading,Received
+586,SHP-2026-0178,Packing List,Received
+587,SHP-2026-0179,Commercial Invoice,Received
+588,SHP-2026-0179,Bill of Lading,Received
+589,SHP-2026-0179,Packing List,Received
+590,SHP-2026-0179,Certificate of Origin,Received
+591,SHP-2026-0180,Commercial Invoice,Received
+592,SHP-2026-0180,Bill of Lading,Received
+593,SHP-2026-0180,Packing List,Received
+594,SHP-2026-0181,Commercial Invoice,Received
+595,SHP-2026-0181,CMR,Received
+596,SHP-2026-0181,Packing List,Received
+597,SHP-2026-0182,Commercial Invoice,Received
+598,SHP-2026-0182,Bill of Lading,Received
+599,SHP-2026-0182,Packing List,Received
+600,SHP-2026-0183,Commercial Invoice,Received
+601,SHP-2026-0183,Air Waybill,Received
+602,SHP-2026-0183,Packing List,Received
+603,SHP-2026-0184,Commercial Invoice,Received
+604,SHP-2026-0184,Bill of Lading,Received
+605,SHP-2026-0184,Packing List,Received
+606,SHP-2026-0185,Commercial Invoice,Received
+607,SHP-2026-0185,Bill of Lading,Received
+608,SHP-2026-0185,Packing List,Pending
+609,SHP-2026-0185,Certificate of Origin,Received
+610,SHP-2026-0186,Commercial Invoice,Received
+611,SHP-2026-0186,Air Waybill,Received
+612,SHP-2026-0186,Packing List,Received
+613,SHP-2026-0187,Commercial Invoice,Received
+614,SHP-2026-0187,Bill of Lading,Received
+615,SHP-2026-0187,Packing List,Received
+616,SHP-2026-0188,Commercial Invoice,Received
+617,SHP-2026-0188,Bill of Lading,Received
+618,SHP-2026-0188,Packing List,Received
+619,SHP-2026-0189,Commercial Invoice,Received
+620,SHP-2026-0189,Bill of Lading,Received
+621,SHP-2026-0189,Packing List,Received
+622,SHP-2026-0190,Commercial Invoice,Received
+623,SHP-2026-0190,Bill of Lading,Received
+624,SHP-2026-0190,Packing List,Received
+625,SHP-2026-0190,Certificate of Origin,Received
+626,SHP-2026-0191,Commercial Invoice,Received
+627,SHP-2026-0191,Bill of Lading,Received
+628,SHP-2026-0191,Packing List,Received
+629,SHP-2026-0191,Certificate of Origin,Received
+630,SHP-2026-0192,Commercial Invoice,Received
+631,SHP-2026-0192,CMR,Pending
+632,SHP-2026-0192,Packing List,Pending
+633,SHP-2026-0193,Commercial Invoice,Received
+634,SHP-2026-0193,Air Waybill,Received
+635,SHP-2026-0193,Packing List,Received
+636,SHP-2026-0194,Commercial Invoice,Received
+637,SHP-2026-0194,CMR,Received
+638,SHP-2026-0194,Packing List,Received
+639,SHP-2026-0195,Commercial Invoice,Received
+640,SHP-2026-0195,Bill of Lading,Received
+641,SHP-2026-0195,Packing List,Received
+642,SHP-2026-0195,Certificate of Origin,Pending
+643,SHP-2026-0196,Commercial Invoice,Received
+644,SHP-2026-0196,Bill of Lading,Received
+645,SHP-2026-0196,Packing List,Received
+646,SHP-2026-0197,Commercial Invoice,Received
+647,SHP-2026-0197,Bill of Lading,Received
+648,SHP-2026-0197,Packing List,Received
+649,SHP-2026-0197,Certificate of Origin,Received
+650,SHP-2026-0198,Commercial Invoice,Pending
+651,SHP-2026-0198,Bill of Lading,Received
+652,SHP-2026-0198,Packing List,Received
+653,SHP-2026-0199,Commercial Invoice,Received
+654,SHP-2026-0199,Bill of Lading,Received
+655,SHP-2026-0199,Packing List,Received
+656,SHP-2026-0200,Commercial Invoice,Pending
+657,SHP-2026-0200,CMR,Received
+658,SHP-2026-0200,Packing List,Received
+659,SHP-2026-0201,Commercial Invoice,Received
+660,SHP-2026-0201,CMR,Received
+661,SHP-2026-0201,Packing List,Received
+662,SHP-2026-0202,Commercial Invoice,Received
+663,SHP-2026-0202,Air Waybill,Received
+664,SHP-2026-0202,Packing List,Received
+665,SHP-2026-0203,Commercial Invoice,Received
+666,SHP-2026-0203,Bill of Lading,Received
+667,SHP-2026-0203,Packing List,Received
+668,SHP-2026-0204,Commercial Invoice,Received
+669,SHP-2026-0204,CMR,Received
+670,SHP-2026-0204,Packing List,Received
+671,SHP-2026-0205,Commercial Invoice,Received
+672,SHP-2026-0205,CMR,Received
+673,SHP-2026-0205,Packing List,Received
+674,SHP-2026-0205,Certificate of Origin,Received
+675,SHP-2026-0206,Commercial Invoice,Received
+676,SHP-2026-0206,Bill of Lading,Received
+677,SHP-2026-0206,Packing List,Received
+678,SHP-2026-0207,Commercial Invoice,Received
+679,SHP-2026-0207,Air Waybill,Received
+680,SHP-2026-0207,Packing List,Received
+681,SHP-2026-0207,Certificate of Origin,Received
+682,SHP-2026-0208,Commercial Invoice,Received
+683,SHP-2026-0208,Air Waybill,Received
+684,SHP-2026-0208,Packing List,Received
+685,SHP-2026-0209,Commercial Invoice,Received
+686,SHP-2026-0209,Air Waybill,Received
+687,SHP-2026-0209,Packing List,Received
+688,SHP-2026-0210,Commercial Invoice,Received
+689,SHP-2026-0210,CMR,Received
+690,SHP-2026-0210,Packing List,Received
+691,SHP-2026-0211,Commercial Invoice,Received
+692,SHP-2026-0211,Bill of Lading,Received
+693,SHP-2026-0211,Packing List,Received
+694,SHP-2026-0212,Commercial Invoice,Received
+695,SHP-2026-0212,Air Waybill,Received
+696,SHP-2026-0212,Packing List,Received
+697,SHP-2026-0213,Commercial Invoice,Received
+698,SHP-2026-0213,Air Waybill,Received
+699,SHP-2026-0213,Packing List,Received
+700,SHP-2026-0214,Commercial Invoice,Received
+701,SHP-2026-0214,Bill of Lading,Received
+702,SHP-2026-0214,Packing List,Received
+703,SHP-2026-0215,Commercial Invoice,Received
+704,SHP-2026-0215,Bill of Lading,Received
+705,SHP-2026-0215,Packing List,Received
+706,SHP-2026-0215,Certificate of Origin,Received
+707,SHP-2026-0216,Commercial Invoice,Received
+708,SHP-2026-0216,Bill of Lading,Received
+709,SHP-2026-0216,Packing List,Received
+710,SHP-2026-0217,Commercial Invoice,Received
+711,SHP-2026-0217,Bill of Lading,Received
+712,SHP-2026-0217,Packing List,Received
+713,SHP-2026-0218,Commercial Invoice,Received
+714,SHP-2026-0218,Bill of Lading,Received
+715,SHP-2026-0218,Packing List,Received
+716,SHP-2026-0219,Commercial Invoice,Received
+717,SHP-2026-0219,Bill of Lading,Received
+718,SHP-2026-0219,Packing List,Pending
+719,SHP-2026-0219,Certificate of Origin,Received
+720,SHP-2026-0220,Commercial Invoice,Received
+721,SHP-2026-0220,Air Waybill,Received
+722,SHP-2026-0220,Packing List,Received

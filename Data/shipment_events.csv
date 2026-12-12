@@ -1,0 +1,600 @@
+event_id,shipment_id,event_date,event_type,description
+1,SHP-2026-0001,2026-09-23,Status Change,Departed Frankfurt
+2,SHP-2026-0001,2026-09-23,Delay,Departure delayed by 2 day(s)
+3,SHP-2026-0001,2026-09-27,Status Change,Delivered at Sao Paulo (GRU)
+4,SHP-2026-0001,2026-09-25,Customs Hold,Cargo held by customs - released after clearance
+5,SHP-2026-0002,2026-09-27,Status Change,Departed Itajai
+6,SHP-2026-0002,2026-10-30,Status Change,Delivered at Shanghai
+7,SHP-2026-0003,2026-11-16,Status Change,Departed Shenzhen
+8,SHP-2026-0003,2026-11-16,Delay,Departure delayed by 2 day(s)
+9,SHP-2026-0004,2026-11-06,Status Change,Departed Sao Paulo
+10,SHP-2026-0004,2026-11-16,Status Change,Delivered at Montevideo
+11,SHP-2026-0004,2026-11-08,Delay,Vessel schedule change - estimated delay 6 day(s)
+12,SHP-2026-0005,2026-09-10,Status Change,Departed Hamburg
+13,SHP-2026-0005,2026-09-10,Delay,Departure delayed by 1 day(s)
+14,SHP-2026-0005,2026-10-02,Status Change,Delivered at Santos
+15,SHP-2026-0006,2026-11-03,Status Change,Departed Los Angeles
+16,SHP-2026-0006,2026-11-19,Delay,Weather conditions - estimated delay 7 day(s)
+17,SHP-2026-0007,2026-09-16,Status Change,Departed Miami
+18,SHP-2026-0007,2026-09-21,Status Change,Delivered at Sao Paulo (GRU)
+19,SHP-2026-0008,2026-11-11,Status Change,Departed Paranagua
+20,SHP-2026-0009,2026-11-19,Status Change,Departed Santiago
+21,SHP-2026-0009,2026-11-19,Delay,Departure delayed by 3 day(s)
+22,SHP-2026-0009,2026-11-26,Status Change,Delivered at Foz do Iguacu
+23,SHP-2026-0010,2026-12-06,Status Change,Departed Paranagua
+24,SHP-2026-0010,2026-12-06,Delay,Departure delayed by 2 day(s)
+25,SHP-2026-0011,2026-11-23,Status Change,Departed Santiago
+26,SHP-2026-0011,2026-11-27,Status Change,Delivered at Sao Paulo (GRU)
+27,SHP-2026-0012,2026-10-31,Status Change,Departed Foz do Iguacu
+28,SHP-2026-0012,2026-11-07,Status Change,Delivered at Santiago
+29,SHP-2026-0012,2026-11-03,Customs Hold,Cargo held by customs - released after clearance
+30,SHP-2026-0013,2026-08-19,Status Change,Departed Uruguaiana
+31,SHP-2026-0013,2026-08-24,Status Change,Delivered at Asuncion
+32,SHP-2026-0014,2026-12-06,Status Change,Departed Houston
+33,SHP-2026-0014,2026-12-06,Delay,Departure delayed by 1 day(s)
+34,SHP-2026-0014,2026-12-11,Customs Hold,Cargo held by customs at Santos - inspection
+35,SHP-2026-0015,2026-11-24,Status Change,Departed Houston
+36,SHP-2026-0015,2026-11-24,Delay,Departure delayed by 2 day(s)
+37,SHP-2026-0016,2026-11-28,Status Change,Departed Frankfurt
+38,SHP-2026-0016,2026-12-05,Status Change,Delivered at Sao Paulo (GRU)
+39,SHP-2026-0016,2026-11-30,Delay,Airline capacity shortage - estimated delay 2 day(s)
+40,SHP-2026-0017,2026-11-30,Status Change,Departed Asuncion
+41,SHP-2026-0017,2026-12-06,Status Change,Delivered at Foz do Iguacu
+42,SHP-2026-0017,2026-12-02,Delay,Border queue - estimated delay 2 day(s)
+43,SHP-2026-0018,2026-07-23,Status Change,Departed Itajai
+44,SHP-2026-0018,2026-08-19,Status Change,Delivered at Rotterdam
+45,SHP-2026-0018,2026-08-04,Delay,Weather conditions - estimated delay 2 day(s)
+46,SHP-2026-0019,2026-10-01,Status Change,Departed Houston
+47,SHP-2026-0019,2026-10-01,Delay,Departure delayed by 2 day(s)
+48,SHP-2026-0019,2026-10-22,Status Change,Delivered at Santos
+49,SHP-2026-0019,2026-10-10,Delay,Missed connection - estimated delay 2 day(s)
+50,SHP-2026-0020,2026-09-13,Status Change,Departed Valencia
+51,SHP-2026-0020,2026-09-30,Status Change,Delivered at Paranagua
+52,SHP-2026-0021,2026-10-06,Status Change,Departed Sao Paulo (GRU)
+53,SHP-2026-0021,2026-10-06,Delay,Departure delayed by 1 day(s)
+54,SHP-2026-0021,2026-10-12,Status Change,Delivered at Shanghai
+55,SHP-2026-0022,2026-11-23,Status Change,Departed Santos
+56,SHP-2026-0023,2026-11-03,Status Change,Departed Valencia
+57,SHP-2026-0023,2026-11-03,Delay,Departure delayed by 1 day(s)
+58,SHP-2026-0023,2026-11-24,Status Change,Delivered at Itajai
+59,SHP-2026-0024,2026-10-29,Status Change,Departed Buenos Aires
+60,SHP-2026-0024,2026-11-06,Status Change,Delivered at Itajai
+61,SHP-2026-0025,2026-10-12,Status Change,Departed Santos
+62,SHP-2026-0025,2026-10-12,Delay,Departure delayed by 3 day(s)
+63,SHP-2026-0025,2026-11-08,Status Change,Delivered at Hamburg
+64,SHP-2026-0025,2026-10-24,Delay,Missed connection - estimated delay 2 day(s)
+65,SHP-2026-0026,2026-12-05,Status Change,Departed Asuncion
+66,SHP-2026-0026,2026-12-10,Status Change,Delivered at Foz do Iguacu
+67,SHP-2026-0027,2026-10-31,Status Change,Departed Campinas (VCP)
+68,SHP-2026-0027,2026-10-31,Delay,Departure delayed by 3 day(s)
+69,SHP-2026-0027,2026-11-05,Status Change,Delivered at Frankfurt
+70,SHP-2026-0028,2026-09-26,Status Change,Departed Foz do Iguacu
+71,SHP-2026-0028,2026-10-03,Status Change,Delivered at Santiago
+72,SHP-2026-0029,2026-09-21,Status Change,Departed Foz do Iguacu
+73,SHP-2026-0029,2026-09-21,Delay,Departure delayed by 3 day(s)
+74,SHP-2026-0029,2026-09-30,Status Change,Delivered at Montevideo
+75,SHP-2026-0029,2026-09-23,Delay,Airline capacity shortage - estimated delay 4 day(s)
+76,SHP-2026-0030,2026-10-15,Status Change,Departed Los Angeles
+77,SHP-2026-0030,2026-11-18,Status Change,Delivered at Santos
+78,SHP-2026-0030,2026-10-31,Delay,Vessel schedule change - estimated delay 2 day(s)
+79,SHP-2026-0030,2026-10-31,Customs Hold,Cargo held by customs - released after clearance
+80,SHP-2026-0031,2026-09-19,Status Change,Departed Santos
+81,SHP-2026-0031,2026-10-08,Status Change,Delivered at Buenos Aires
+82,SHP-2026-0031,2026-09-21,Delay,Port congestion - estimated delay 14 day(s)
+83,SHP-2026-0032,2026-10-12,Status Change,Departed Shanghai
+84,SHP-2026-0032,2026-10-12,Delay,Departure delayed by 2 day(s)
+85,SHP-2026-0032,2026-10-17,Status Change,Delivered at Campinas (VCP)
+86,SHP-2026-0033,2026-09-13,Status Change,Departed Itajai
+87,SHP-2026-0033,2026-10-22,Status Change,Delivered at Shenzhen
+88,SHP-2026-0033,2026-10-02,Customs Hold,Cargo held by customs - released after clearance
+89,SHP-2026-0034,2026-10-10,Status Change,Departed Asuncion
+90,SHP-2026-0034,2026-10-10,Delay,Departure delayed by 1 day(s)
+91,SHP-2026-0034,2026-10-18,Status Change,Delivered at Uruguaiana
+92,SHP-2026-0034,2026-10-12,Delay,Border queue - estimated delay 4 day(s)
+93,SHP-2026-0035,2026-11-24,Status Change,Departed Rotterdam
+94,SHP-2026-0035,2026-11-24,Delay,Departure delayed by 3 day(s)
+95,SHP-2026-0036,2026-12-02,Status Change,Departed Buenos Aires
+96,SHP-2026-0036,2026-12-07,Status Change,Delivered at Rio de Janeiro
+97,SHP-2026-0037,2026-11-30,Status Change,Departed Santos
+98,SHP-2026-0037,2026-11-30,Delay,Departure delayed by 1 day(s)
+99,SHP-2026-0037,2026-12-11,Customs Hold,Cargo held by customs at Santos - inspection
+100,SHP-2026-0038,2026-08-28,Status Change,Departed Buenos Aires
+101,SHP-2026-0038,2026-08-28,Delay,Departure delayed by 1 day(s)
+102,SHP-2026-0038,2026-09-04,Status Change,Delivered at Paranagua
+103,SHP-2026-0038,2026-08-30,Delay,Port congestion - estimated delay 2 day(s)
+104,SHP-2026-0039,2026-09-18,Status Change,Departed Paranagua
+105,SHP-2026-0039,2026-09-18,Delay,Departure delayed by 1 day(s)
+106,SHP-2026-0039,2026-10-26,Status Change,Delivered at Shenzhen
+107,SHP-2026-0040,2026-10-02,Status Change,Departed Sao Paulo (GRU)
+108,SHP-2026-0040,2026-10-07,Status Change,Delivered at Frankfurt
+109,SHP-2026-0041,2026-10-20,Status Change,Departed Santiago
+110,SHP-2026-0041,2026-10-20,Delay,Departure delayed by 2 day(s)
+111,SHP-2026-0041,2026-10-23,Status Change,Delivered at Sao Paulo (GRU)
+112,SHP-2026-0041,2026-10-21,Customs Hold,Cargo held by customs - released after clearance
+113,SHP-2026-0042,2026-10-19,Status Change,Departed Valencia
+114,SHP-2026-0042,2026-10-19,Delay,Departure delayed by 1 day(s)
+115,SHP-2026-0042,2026-11-08,Status Change,Delivered at Rio de Janeiro
+116,SHP-2026-0042,2026-10-29,Damage,Minor damage reported
+117,SHP-2026-0043,2026-08-16,Status Change,Departed Santiago
+118,SHP-2026-0043,2026-08-28,Status Change,Delivered at Foz do Iguacu
+119,SHP-2026-0043,2026-08-20,Delay,Weather conditions - estimated delay 4 day(s)
+120,SHP-2026-0044,2026-11-11,Status Change,Departed Buenos Aires
+121,SHP-2026-0044,2026-11-18,Status Change,Delivered at Santos
+122,SHP-2026-0044,2026-11-13,Delay,Airline capacity shortage - estimated delay 2 day(s)
+123,SHP-2026-0045,2026-12-09,Status Change,Departed Buenos Aires
+124,SHP-2026-0045,2026-12-09,Delay,Departure delayed by 2 day(s)
+125,SHP-2026-0046,2026-11-16,Status Change,Departed Buenos Aires
+126,SHP-2026-0046,2026-11-16,Delay,Departure delayed by 2 day(s)
+127,SHP-2026-0046,2026-11-28,Status Change,Delivered at Paranagua
+128,SHP-2026-0046,2026-11-21,Delay,Airline capacity shortage - estimated delay 2 day(s)
+129,SHP-2026-0047,2026-09-26,Status Change,Departed Itajai
+130,SHP-2026-0047,2026-09-26,Delay,Departure delayed by 3 day(s)
+131,SHP-2026-0047,2026-11-01,Status Change,Delivered at Shanghai
+132,SHP-2026-0047,2026-10-13,Delay,Airline capacity shortage - estimated delay 2 day(s)
+133,SHP-2026-0048,2026-09-22,Status Change,Departed Campinas (VCP)
+134,SHP-2026-0048,2026-09-22,Delay,Departure delayed by 2 day(s)
+135,SHP-2026-0048,2026-09-30,Status Change,Delivered at Miami
+136,SHP-2026-0048,2026-09-24,Delay,Airline capacity shortage - estimated delay 4 day(s)
+137,SHP-2026-0049,2026-07-28,Status Change,Departed Paranagua
+138,SHP-2026-0049,2026-08-31,Status Change,Delivered at Los Angeles
+139,SHP-2026-0050,2026-10-06,Status Change,Departed Miami
+140,SHP-2026-0050,2026-10-10,Status Change,Delivered at Sao Paulo (GRU)
+141,SHP-2026-0051,2026-11-03,Status Change,Departed Paranagua
+142,SHP-2026-0051,2026-11-03,Delay,Departure delayed by 2 day(s)
+143,SHP-2026-0051,2026-12-07,Status Change,Delivered at Hamburg
+144,SHP-2026-0051,2026-11-16,Delay,Late cargo release - estimated delay 8 day(s)
+145,SHP-2026-0052,2026-10-17,Status Change,Departed Valencia
+146,SHP-2026-0052,2026-11-08,Status Change,Delivered at Rio de Janeiro
+147,SHP-2026-0053,2026-11-03,Status Change,Departed Shanghai
+148,SHP-2026-0053,2026-12-10,Status Change,Delivered at Itajai
+149,SHP-2026-0054,2026-10-04,Status Change,Departed Shenzhen
+150,SHP-2026-0054,2026-11-16,Status Change,Delivered at Paranagua
+151,SHP-2026-0054,2026-10-23,Delay,Weather conditions - estimated delay 4 day(s)
+152,SHP-2026-0055,2026-09-20,Status Change,Departed Buenos Aires
+153,SHP-2026-0055,2026-10-14,Status Change,Delivered at Itajai
+154,SHP-2026-0055,2026-09-23,Delay,Missed connection - estimated delay 17 day(s)
+155,SHP-2026-0056,2026-10-03,Status Change,Departed Foz do Iguacu
+156,SHP-2026-0056,2026-10-03,Delay,Departure delayed by 2 day(s)
+157,SHP-2026-0056,2026-10-12,Status Change,Delivered at Santiago
+158,SHP-2026-0057,2026-11-28,Status Change,Departed Los Angeles
+159,SHP-2026-0057,2026-12-11,Documentation Pending,Shipment blocked: missing documents
+160,SHP-2026-0058,2026-08-09,Status Change,Departed Santiago
+161,SHP-2026-0058,2026-08-13,Status Change,Delivered at Sao Paulo (GRU)
+162,SHP-2026-0059,2026-11-23,Status Change,Departed Shenzhen
+163,SHP-2026-0059,2026-11-23,Delay,Departure delayed by 2 day(s)
+164,SHP-2026-0059,2026-12-11,Customs Hold,Cargo held by customs at Rio de Janeiro - inspection
+165,SHP-2026-0060,2026-07-19,Status Change,Departed Valencia
+166,SHP-2026-0060,2026-07-19,Delay,Departure delayed by 1 day(s)
+167,SHP-2026-0060,2026-08-05,Status Change,Delivered at Santos
+168,SHP-2026-0061,2026-09-15,Status Change,Departed Buenos Aires
+169,SHP-2026-0061,2026-09-15,Delay,Departure delayed by 1 day(s)
+170,SHP-2026-0061,2026-09-25,Status Change,Delivered at Santos
+171,SHP-2026-0061,2026-09-19,Delay,Port congestion - estimated delay 2 day(s)
+172,SHP-2026-0062,2026-12-03,Status Change,Departed Foz do Iguacu
+173,SHP-2026-0062,2026-12-11,Status Change,Delivered at Santiago
+174,SHP-2026-0063,2026-10-28,Status Change,Departed Santos
+175,SHP-2026-0063,2026-11-24,Status Change,Delivered at Hamburg
+176,SHP-2026-0063,2026-11-09,Delay,Border queue - estimated delay 2 day(s)
+177,SHP-2026-0064,2026-10-17,Status Change,Departed Sao Paulo
+178,SHP-2026-0064,2026-10-17,Delay,Departure delayed by 1 day(s)
+179,SHP-2026-0064,2026-10-26,Status Change,Delivered at Montevideo
+180,SHP-2026-0064,2026-10-19,Delay,Late cargo release - estimated delay 5 day(s)
+181,SHP-2026-0065,2026-11-20,Status Change,Departed Sao Paulo (GRU)
+182,SHP-2026-0065,2026-11-25,Status Change,Delivered at Frankfurt
+183,SHP-2026-0066,2026-11-18,Status Change,Departed Miami
+184,SHP-2026-0066,2026-11-18,Delay,Departure delayed by 3 day(s)
+185,SHP-2026-0066,2026-11-21,Status Change,Delivered at Campinas (VCP)
+186,SHP-2026-0067,2026-11-08,Status Change,Departed Campinas (VCP)
+187,SHP-2026-0067,2026-11-08,Delay,Departure delayed by 2 day(s)
+188,SHP-2026-0067,2026-11-13,Status Change,Delivered at Shanghai
+189,SHP-2026-0068,2026-12-02,Status Change,Departed Santos
+190,SHP-2026-0068,2026-12-02,Delay,Departure delayed by 2 day(s)
+191,SHP-2026-0069,2026-09-19,Status Change,Departed Foz do Iguacu
+192,SHP-2026-0069,2026-09-24,Status Change,Delivered at Buenos Aires
+193,SHP-2026-0070,2026-12-08,Status Change,Departed Miami
+194,SHP-2026-0071,2026-12-05,Status Change,Departed Houston
+195,SHP-2026-0071,2026-12-05,Delay,Departure delayed by 2 day(s)
+196,SHP-2026-0072,2026-10-01,Status Change,Departed Santiago
+197,SHP-2026-0072,2026-10-01,Delay,Departure delayed by 1 day(s)
+198,SHP-2026-0072,2026-10-05,Status Change,Delivered at Campinas (VCP)
+199,SHP-2026-0073,2026-09-04,Status Change,Departed Shanghai
+200,SHP-2026-0073,2026-10-08,Status Change,Delivered at Santos
+201,SHP-2026-0074,2026-10-31,Status Change,Departed Campinas (VCP)
+202,SHP-2026-0074,2026-10-31,Delay,Departure delayed by 3 day(s)
+203,SHP-2026-0074,2026-11-04,Status Change,Delivered at Frankfurt
+204,SHP-2026-0075,2026-10-04,Status Change,Departed Itajai
+205,SHP-2026-0075,2026-11-12,Status Change,Delivered at Shanghai
+206,SHP-2026-0075,2026-10-22,Delay,Vessel schedule change - estimated delay 2 day(s)
+207,SHP-2026-0076,2026-10-04,Status Change,Departed Campinas (VCP)
+208,SHP-2026-0076,2026-10-04,Delay,Departure delayed by 3 day(s)
+209,SHP-2026-0076,2026-10-14,Status Change,Delivered at Shanghai
+210,SHP-2026-0076,2026-10-06,Delay,Border queue - estimated delay 5 day(s)
+211,SHP-2026-0076,2026-10-06,Customs Hold,Cargo held by customs - released after clearance
+212,SHP-2026-0077,2026-09-19,Status Change,Departed Itajai
+213,SHP-2026-0077,2026-09-19,Delay,Departure delayed by 3 day(s)
+214,SHP-2026-0077,2026-10-31,Status Change,Delivered at Shenzhen
+215,SHP-2026-0077,2026-10-08,Delay,Vessel schedule change - estimated delay 4 day(s)
+216,SHP-2026-0078,2026-11-16,Status Change,Departed Buenos Aires
+217,SHP-2026-0078,2026-11-16,Delay,Departure delayed by 2 day(s)
+218,SHP-2026-0078,2026-12-05,Status Change,Delivered at Paranagua
+219,SHP-2026-0078,2026-11-20,Delay,Airline capacity shortage - estimated delay 10 day(s)
+220,SHP-2026-0079,2026-08-27,Status Change,Departed Asuncion
+221,SHP-2026-0079,2026-08-30,Status Change,Delivered at Foz do Iguacu
+222,SHP-2026-0080,2026-08-12,Status Change,Departed Santiago
+223,SHP-2026-0080,2026-08-12,Delay,Departure delayed by 1 day(s)
+224,SHP-2026-0080,2026-08-20,Status Change,Delivered at Foz do Iguacu
+225,SHP-2026-0080,2026-08-16,Damage,Minor damage reported
+226,SHP-2026-0081,2026-10-27,Status Change,Departed Rotterdam
+227,SHP-2026-0081,2026-10-27,Delay,Departure delayed by 1 day(s)
+228,SHP-2026-0081,2026-11-21,Status Change,Delivered at Rio de Janeiro
+229,SHP-2026-0082,2026-09-04,Status Change,Departed Rio de Janeiro
+230,SHP-2026-0082,2026-09-04,Delay,Departure delayed by 1 day(s)
+231,SHP-2026-0082,2026-10-08,Status Change,Delivered at Shenzhen
+232,SHP-2026-0083,2026-11-05,Status Change,Departed Miami
+233,SHP-2026-0083,2026-11-05,Delay,Departure delayed by 1 day(s)
+234,SHP-2026-0083,2026-11-09,Status Change,Delivered at Campinas (VCP)
+235,SHP-2026-0084,2026-09-07,Status Change,Departed Sao Paulo
+236,SHP-2026-0084,2026-09-07,Delay,Departure delayed by 2 day(s)
+237,SHP-2026-0084,2026-09-12,Status Change,Delivered at Montevideo
+238,SHP-2026-0085,2026-09-18,Status Change,Departed Valencia
+239,SHP-2026-0085,2026-10-04,Status Change,Delivered at Rio de Janeiro
+240,SHP-2026-0086,2026-11-16,Status Change,Departed Houston
+241,SHP-2026-0086,2026-11-27,Delay,Truck breakdown - estimated delay 5 day(s)
+242,SHP-2026-0087,2026-12-09,Status Change,Departed Campinas (VCP)
+243,SHP-2026-0087,2026-12-09,Delay,Departure delayed by 3 day(s)
+244,SHP-2026-0088,2026-12-07,Status Change,Departed Rio de Janeiro
+245,SHP-2026-0088,2026-12-07,Delay,Departure delayed by 3 day(s)
+246,SHP-2026-0089,2026-12-07,Status Change,Departed Itajai
+247,SHP-2026-0090,2026-07-29,Status Change,Departed Shenzhen
+248,SHP-2026-0090,2026-09-06,Status Change,Delivered at Rio de Janeiro
+249,SHP-2026-0091,2026-12-08,Status Change,Departed Hamburg
+250,SHP-2026-0091,2026-12-08,Delay,Departure delayed by 1 day(s)
+251,SHP-2026-0092,2026-10-28,Status Change,Departed Itajai
+252,SHP-2026-0092,2026-10-28,Delay,Departure delayed by 1 day(s)
+253,SHP-2026-0092,2026-12-04,Status Change,Delivered at Shenzhen
+254,SHP-2026-0093,2026-11-24,Status Change,Departed Miami
+255,SHP-2026-0093,2026-11-24,Delay,Departure delayed by 1 day(s)
+256,SHP-2026-0093,2026-11-28,Status Change,Delivered at Campinas (VCP)
+257,SHP-2026-0094,2026-08-08,Status Change,Departed Sao Paulo (GRU)
+258,SHP-2026-0094,2026-08-08,Delay,Departure delayed by 3 day(s)
+259,SHP-2026-0094,2026-08-11,Status Change,Delivered at Miami
+260,SHP-2026-0095,2026-10-31,Status Change,Departed Santos
+261,SHP-2026-0095,2026-10-31,Delay,Departure delayed by 1 day(s)
+262,SHP-2026-0095,2026-12-04,Status Change,Delivered at Shanghai
+263,SHP-2026-0096,2026-10-28,Status Change,Departed Rio de Janeiro
+264,SHP-2026-0096,2026-12-04,Status Change,Delivered at Shenzhen
+265,SHP-2026-0097,2026-10-23,Status Change,Departed Buenos Aires
+266,SHP-2026-0097,2026-11-16,Status Change,Delivered at Rio de Janeiro
+267,SHP-2026-0097,2026-10-26,Delay,Border queue - estimated delay 17 day(s)
+268,SHP-2026-0097,2026-10-26,Customs Hold,Cargo held by customs - released after clearance
+269,SHP-2026-0098,2026-11-07,Status Change,Departed Itajai
+270,SHP-2026-0098,2026-11-07,Delay,Departure delayed by 1 day(s)
+271,SHP-2026-0098,2026-11-28,Status Change,Delivered at Houston
+272,SHP-2026-0099,2026-11-23,Status Change,Departed Itajai
+273,SHP-2026-0099,2026-11-23,Delay,Departure delayed by 1 day(s)
+274,SHP-2026-0099,2026-12-02,Documentation Pending,Shipment blocked: missing documents
+275,SHP-2026-0100,2026-09-07,Status Change,Departed Valencia
+276,SHP-2026-0100,2026-09-26,Status Change,Delivered at Rio de Janeiro
+277,SHP-2026-0101,2026-10-22,Status Change,Departed Santiago
+278,SHP-2026-0101,2026-10-22,Delay,Departure delayed by 2 day(s)
+279,SHP-2026-0101,2026-10-26,Status Change,Delivered at Sao Paulo (GRU)
+280,SHP-2026-0101,2026-10-23,Customs Hold,Cargo held by customs - released after clearance
+281,SHP-2026-0102,2026-11-28,Status Change,Departed Rio de Janeiro
+282,SHP-2026-0103,2026-08-02,Status Change,Departed Santiago
+283,SHP-2026-0103,2026-08-05,Status Change,Delivered at Campinas (VCP)
+284,SHP-2026-0104,2026-09-10,Status Change,Departed Foz do Iguacu
+285,SHP-2026-0104,2026-09-10,Delay,Departure delayed by 3 day(s)
+286,SHP-2026-0104,2026-09-18,Status Change,Delivered at Santiago
+287,SHP-2026-0105,2026-10-02,Status Change,Departed Sao Paulo (GRU)
+288,SHP-2026-0105,2026-10-02,Delay,Departure delayed by 1 day(s)
+289,SHP-2026-0105,2026-10-06,Status Change,Delivered at Frankfurt
+290,SHP-2026-0106,2026-11-14,Status Change,Departed Valencia
+291,SHP-2026-0106,2026-12-07,Status Change,Delivered at Paranagua
+292,SHP-2026-0106,2026-11-23,Delay,Port congestion - estimated delay 5 day(s)
+293,SHP-2026-0107,2026-11-14,Status Change,Departed Itajai
+294,SHP-2026-0107,2026-11-14,Delay,Departure delayed by 1 day(s)
+295,SHP-2026-0108,2026-11-26,Status Change,Departed Rio de Janeiro
+296,SHP-2026-0108,2026-11-26,Delay,Departure delayed by 2 day(s)
+297,SHP-2026-0109,2026-11-11,Status Change,Departed Rotterdam
+298,SHP-2026-0109,2026-12-06,Status Change,Delivered at Paranagua
+299,SHP-2026-0109,2026-11-22,Delay,Border queue - estimated delay 2 day(s)
+300,SHP-2026-0110,2026-08-16,Status Change,Departed Shenzhen
+301,SHP-2026-0110,2026-09-24,Status Change,Delivered at Itajai
+302,SHP-2026-0111,2026-10-19,Status Change,Departed Buenos Aires
+303,SHP-2026-0111,2026-10-24,Status Change,Delivered at Foz do Iguacu
+304,SHP-2026-0112,2026-11-29,Status Change,Departed Miami
+305,SHP-2026-0112,2026-11-29,Delay,Departure delayed by 1 day(s)
+306,SHP-2026-0112,2026-12-03,Status Change,Delivered at Campinas (VCP)
+307,SHP-2026-0113,2026-12-08,Status Change,Departed Shenzhen
+308,SHP-2026-0113,2026-12-08,Delay,Departure delayed by 1 day(s)
+309,SHP-2026-0114,2026-11-25,Status Change,Departed Houston
+310,SHP-2026-0114,2026-11-25,Delay,Departure delayed by 1 day(s)
+311,SHP-2026-0115,2026-11-26,Status Change,Departed Buenos Aires
+312,SHP-2026-0115,2026-12-09,Status Change,Delivered at Paranagua
+313,SHP-2026-0115,2026-11-29,Delay,Port congestion - estimated delay 6 day(s)
+314,SHP-2026-0116,2026-11-28,Status Change,Departed Paranagua
+315,SHP-2026-0117,2026-07-29,Status Change,Departed Buenos Aires
+316,SHP-2026-0117,2026-07-29,Delay,Departure delayed by 2 day(s)
+317,SHP-2026-0117,2026-08-04,Status Change,Delivered at Rio de Janeiro
+318,SHP-2026-0118,2026-11-04,Status Change,Departed Santiago
+319,SHP-2026-0118,2026-11-07,Status Change,Delivered at Campinas (VCP)
+320,SHP-2026-0119,2026-11-21,Status Change,Departed Valencia
+321,SHP-2026-0119,2026-11-29,Delay,Missed connection - estimated delay 6 day(s)
+322,SHP-2026-0120,2026-12-03,Status Change,Departed Itajai
+323,SHP-2026-0120,2026-12-03,Delay,Departure delayed by 2 day(s)
+324,SHP-2026-0120,2026-12-09,Delay,Port congestion - ETA missed
+325,SHP-2026-0121,2026-11-11,Status Change,Departed Asuncion
+326,SHP-2026-0121,2026-11-11,Delay,Departure delayed by 1 day(s)
+327,SHP-2026-0121,2026-11-14,Status Change,Delivered at Uruguaiana
+328,SHP-2026-0122,2026-08-16,Status Change,Departed Sao Paulo
+329,SHP-2026-0122,2026-08-16,Delay,Departure delayed by 1 day(s)
+330,SHP-2026-0122,2026-08-24,Status Change,Delivered at Santiago
+331,SHP-2026-0123,2026-10-10,Status Change,Departed Campinas (VCP)
+332,SHP-2026-0123,2026-10-10,Delay,Departure delayed by 2 day(s)
+333,SHP-2026-0123,2026-10-19,Status Change,Delivered at Shanghai
+334,SHP-2026-0123,2026-10-12,Delay,Port congestion - estimated delay 4 day(s)
+335,SHP-2026-0124,2026-10-20,Status Change,Departed Miami
+336,SHP-2026-0124,2026-10-23,Status Change,Delivered at Sao Paulo (GRU)
+337,SHP-2026-0125,2026-11-06,Status Change,Departed Shenzhen
+338,SHP-2026-0125,2026-11-06,Delay,Departure delayed by 1 day(s)
+339,SHP-2026-0126,2026-12-06,Status Change,Departed Sao Paulo
+340,SHP-2026-0127,2026-10-18,Status Change,Departed Asuncion
+341,SHP-2026-0127,2026-10-18,Delay,Departure delayed by 3 day(s)
+342,SHP-2026-0127,2026-10-21,Status Change,Delivered at Uruguaiana
+343,SHP-2026-0128,2026-11-16,Status Change,Departed Shanghai
+344,SHP-2026-0128,2026-11-16,Delay,Departure delayed by 1 day(s)
+345,SHP-2026-0129,2026-09-27,Status Change,Departed Uruguaiana
+346,SHP-2026-0129,2026-09-27,Delay,Departure delayed by 2 day(s)
+347,SHP-2026-0129,2026-10-02,Status Change,Delivered at Asuncion
+348,SHP-2026-0130,2026-12-03,Status Change,Departed Santos
+349,SHP-2026-0130,2026-12-03,Delay,Departure delayed by 1 day(s)
+350,SHP-2026-0130,2026-12-11,Customs Hold,Cargo held by customs at Santos - inspection
+351,SHP-2026-0131,2026-08-09,Status Change,Departed Houston
+352,SHP-2026-0131,2026-08-09,Delay,Departure delayed by 2 day(s)
+353,SHP-2026-0131,2026-08-29,Status Change,Delivered at Santos
+354,SHP-2026-0132,2026-11-25,Status Change,Departed Paranagua
+355,SHP-2026-0132,2026-11-25,Delay,Departure delayed by 1 day(s)
+356,SHP-2026-0132,2026-11-28,Delay,Missed connection - estimated delay 12 day(s)
+357,SHP-2026-0133,2026-08-05,Status Change,Departed Asuncion
+358,SHP-2026-0133,2026-08-05,Delay,Departure delayed by 1 day(s)
+359,SHP-2026-0133,2026-08-10,Status Change,Delivered at Sao Paulo
+360,SHP-2026-0133,2026-08-06,Delay,Weather conditions - estimated delay 2 day(s)
+361,SHP-2026-0134,2026-07-16,Status Change,Departed Campinas (VCP)
+362,SHP-2026-0134,2026-07-16,Delay,Departure delayed by 1 day(s)
+363,SHP-2026-0134,2026-07-21,Status Change,Delivered at Miami
+364,SHP-2026-0135,2026-07-31,Status Change,Departed Santiago
+365,SHP-2026-0135,2026-07-31,Delay,Departure delayed by 1 day(s)
+366,SHP-2026-0135,2026-08-04,Status Change,Delivered at Sao Paulo (GRU)
+367,SHP-2026-0136,2026-12-02,Status Change,Departed Miami
+368,SHP-2026-0136,2026-12-02,Delay,Departure delayed by 1 day(s)
+369,SHP-2026-0136,2026-12-07,Status Change,Delivered at Campinas (VCP)
+370,SHP-2026-0137,2026-12-08,Status Change,Departed Campinas (VCP)
+371,SHP-2026-0137,2026-12-11,Status Change,Delivered at Miami
+372,SHP-2026-0138,2026-09-21,Status Change,Departed Santiago
+373,SHP-2026-0138,2026-09-25,Status Change,Delivered at Campinas (VCP)
+374,SHP-2026-0139,2026-08-30,Status Change,Departed Santos
+375,SHP-2026-0139,2026-08-30,Delay,Departure delayed by 1 day(s)
+376,SHP-2026-0139,2026-10-03,Status Change,Delivered at Valencia
+377,SHP-2026-0139,2026-09-09,Delay,Late cargo release - estimated delay 13 day(s)
+378,SHP-2026-0140,2026-11-12,Status Change,Departed Shenzhen
+379,SHP-2026-0141,2026-11-26,Status Change,Departed Montevideo
+380,SHP-2026-0141,2026-11-26,Delay,Departure delayed by 3 day(s)
+381,SHP-2026-0141,2026-11-30,Status Change,Delivered at Uruguaiana
+382,SHP-2026-0142,2026-11-14,Status Change,Departed Shanghai
+383,SHP-2026-0142,2026-11-30,Customs Hold,Cargo held by customs at Santos - inspection
+384,SHP-2026-0143,2026-11-13,Status Change,Departed Buenos Aires
+385,SHP-2026-0143,2026-11-17,Status Change,Delivered at Uruguaiana
+386,SHP-2026-0144,2026-09-10,Status Change,Departed Paranagua
+387,SHP-2026-0144,2026-09-10,Delay,Departure delayed by 1 day(s)
+388,SHP-2026-0144,2026-10-04,Status Change,Delivered at Hamburg
+389,SHP-2026-0145,2026-08-28,Status Change,Departed Rotterdam
+390,SHP-2026-0145,2026-09-23,Status Change,Delivered at Itajai
+391,SHP-2026-0146,2026-11-10,Status Change,Departed Buenos Aires
+392,SHP-2026-0146,2026-11-23,Status Change,Delivered at Itajai
+393,SHP-2026-0146,2026-11-14,Delay,Border queue - estimated delay 5 day(s)
+394,SHP-2026-0147,2026-08-25,Status Change,Departed Paranagua
+395,SHP-2026-0147,2026-08-25,Delay,Departure delayed by 3 day(s)
+396,SHP-2026-0147,2026-09-01,Status Change,Delivered at Buenos Aires
+397,SHP-2026-0147,2026-08-28,Customs Hold,Cargo held by customs - released after clearance
+398,SHP-2026-0148,2026-12-02,Status Change,Departed Rotterdam
+399,SHP-2026-0149,2026-11-28,Status Change,Departed Sao Paulo (GRU)
+400,SHP-2026-0149,2026-12-02,Status Change,Delivered at Santiago
+401,SHP-2026-0150,2026-11-08,Status Change,Departed Campinas (VCP)
+402,SHP-2026-0150,2026-11-08,Delay,Departure delayed by 3 day(s)
+403,SHP-2026-0150,2026-11-13,Status Change,Delivered at Shanghai
+404,SHP-2026-0151,2026-08-21,Status Change,Departed Frankfurt
+405,SHP-2026-0151,2026-08-26,Status Change,Delivered at Campinas (VCP)
+406,SHP-2026-0152,2026-10-22,Status Change,Departed Sao Paulo
+407,SHP-2026-0152,2026-10-22,Delay,Departure delayed by 1 day(s)
+408,SHP-2026-0152,2026-10-27,Status Change,Delivered at Montevideo
+409,SHP-2026-0153,2026-08-30,Status Change,Departed Asuncion
+410,SHP-2026-0153,2026-08-30,Delay,Departure delayed by 1 day(s)
+411,SHP-2026-0153,2026-09-03,Status Change,Delivered at Uruguaiana
+412,SHP-2026-0153,2026-09-01,Customs Hold,Cargo held by customs - released after clearance
+413,SHP-2026-0154,2026-10-19,Status Change,Departed Rio de Janeiro
+414,SHP-2026-0154,2026-10-19,Delay,Departure delayed by 1 day(s)
+415,SHP-2026-0154,2026-11-27,Status Change,Delivered at Shenzhen
+416,SHP-2026-0155,2026-12-03,Status Change,Departed Miami
+417,SHP-2026-0155,2026-12-03,Delay,Departure delayed by 1 day(s)
+418,SHP-2026-0155,2026-12-06,Status Change,Delivered at Sao Paulo (GRU)
+419,SHP-2026-0156,2026-09-22,Status Change,Departed Uruguaiana
+420,SHP-2026-0156,2026-09-26,Status Change,Delivered at Asuncion
+421,SHP-2026-0157,2026-11-17,Status Change,Departed Houston
+422,SHP-2026-0157,2026-11-26,Delay,Port congestion - estimated delay 6 day(s)
+423,SHP-2026-0158,2026-11-12,Status Change,Departed Santiago
+424,SHP-2026-0158,2026-11-12,Delay,Departure delayed by 1 day(s)
+425,SHP-2026-0158,2026-11-22,Status Change,Delivered at Sao Paulo
+426,SHP-2026-0158,2026-11-15,Delay,Border queue - estimated delay 3 day(s)
+427,SHP-2026-0159,2026-10-16,Status Change,Departed Montevideo
+428,SHP-2026-0159,2026-10-20,Status Change,Delivered at Uruguaiana
+429,SHP-2026-0160,2026-08-11,Status Change,Departed Frankfurt
+430,SHP-2026-0160,2026-08-15,Status Change,Delivered at Sao Paulo (GRU)
+431,SHP-2026-0160,2026-08-13,Damage,Minor damage reported
+432,SHP-2026-0161,2026-11-15,Status Change,Departed Santos
+433,SHP-2026-0161,2026-11-27,Delay,Weather conditions - estimated delay 16 day(s)
+434,SHP-2026-0162,2026-09-29,Status Change,Departed Itajai
+435,SHP-2026-0162,2026-09-29,Delay,Departure delayed by 2 day(s)
+436,SHP-2026-0162,2026-10-22,Status Change,Delivered at Houston
+437,SHP-2026-0162,2026-10-09,Delay,Missed connection - estimated delay 2 day(s)
+438,SHP-2026-0163,2026-12-05,Status Change,Departed Valencia
+439,SHP-2026-0163,2026-12-05,Delay,Departure delayed by 3 day(s)
+440,SHP-2026-0164,2026-09-19,Status Change,Departed Rio de Janeiro
+441,SHP-2026-0164,2026-09-28,Status Change,Delivered at Buenos Aires
+442,SHP-2026-0165,2026-07-08,Status Change,Departed Campinas (VCP)
+443,SHP-2026-0165,2026-07-15,Status Change,Delivered at Miami
+444,SHP-2026-0165,2026-07-09,Delay,Border queue - estimated delay 4 day(s)
+445,SHP-2026-0166,2026-11-15,Status Change,Departed Paranagua
+446,SHP-2026-0166,2026-12-07,Status Change,Delivered at Rotterdam
+447,SHP-2026-0167,2026-09-14,Status Change,Departed Buenos Aires
+448,SHP-2026-0167,2026-10-06,Status Change,Delivered at Itajai
+449,SHP-2026-0167,2026-09-18,Delay,Port congestion - estimated delay 13 day(s)
+450,SHP-2026-0168,2026-11-19,Status Change,Departed Hamburg
+451,SHP-2026-0168,2026-11-19,Delay,Departure delayed by 1 day(s)
+452,SHP-2026-0168,2026-12-02,Delay,Late cargo release - estimated delay 4 day(s)
+453,SHP-2026-0169,2026-10-15,Status Change,Departed Shanghai
+454,SHP-2026-0169,2026-10-24,Status Change,Delivered at Sao Paulo (GRU)
+455,SHP-2026-0169,2026-10-17,Delay,Airline capacity shortage - estimated delay 4 day(s)
+456,SHP-2026-0169,2026-10-17,Customs Hold,Cargo held by customs - released after clearance
+457,SHP-2026-0170,2026-12-09,Status Change,Departed Sao Paulo (GRU)
+458,SHP-2026-0170,2026-12-09,Delay,Departure delayed by 1 day(s)
+459,SHP-2026-0171,2026-08-03,Status Change,Departed Paranagua
+460,SHP-2026-0171,2026-08-03,Delay,Departure delayed by 2 day(s)
+461,SHP-2026-0171,2026-09-06,Status Change,Delivered at Los Angeles
+462,SHP-2026-0172,2026-08-15,Status Change,Departed Sao Paulo (GRU)
+463,SHP-2026-0172,2026-08-15,Delay,Departure delayed by 1 day(s)
+464,SHP-2026-0172,2026-08-20,Status Change,Delivered at Frankfurt
+465,SHP-2026-0173,2026-11-16,Status Change,Departed Santiago
+466,SHP-2026-0173,2026-11-23,Status Change,Delivered at Uruguaiana
+467,SHP-2026-0174,2026-11-26,Status Change,Departed Santiago
+468,SHP-2026-0174,2026-12-04,Status Change,Delivered at Foz do Iguacu
+469,SHP-2026-0175,2026-11-01,Status Change,Departed Sao Paulo
+470,SHP-2026-0175,2026-11-01,Delay,Departure delayed by 2 day(s)
+471,SHP-2026-0175,2026-11-09,Status Change,Delivered at Santiago
+472,SHP-2026-0176,2026-11-26,Status Change,Departed Sao Paulo (GRU)
+473,SHP-2026-0176,2026-11-30,Status Change,Delivered at Santiago
+474,SHP-2026-0177,2026-10-06,Status Change,Departed Montevideo
+475,SHP-2026-0177,2026-10-06,Delay,Departure delayed by 1 day(s)
+476,SHP-2026-0177,2026-10-11,Status Change,Delivered at Sao Paulo
+477,SHP-2026-0177,2026-10-08,Customs Hold,Cargo held by customs - released after clearance
+478,SHP-2026-0178,2026-11-20,Status Change,Departed Itajai
+479,SHP-2026-0178,2026-12-06,Delay,Missed connection - estimated delay 16 day(s)
+480,SHP-2026-0179,2026-07-30,Status Change,Departed Rio de Janeiro
+481,SHP-2026-0179,2026-07-30,Delay,Departure delayed by 3 day(s)
+482,SHP-2026-0179,2026-08-20,Status Change,Delivered at Rotterdam
+483,SHP-2026-0180,2026-09-14,Status Change,Departed Buenos Aires
+484,SHP-2026-0180,2026-09-14,Delay,Departure delayed by 1 day(s)
+485,SHP-2026-0180,2026-09-21,Status Change,Delivered at Itajai
+486,SHP-2026-0180,2026-09-16,Delay,Vessel schedule change - estimated delay 2 day(s)
+487,SHP-2026-0181,2026-10-04,Status Change,Departed Montevideo
+488,SHP-2026-0181,2026-10-04,Delay,Departure delayed by 1 day(s)
+489,SHP-2026-0181,2026-10-09,Status Change,Delivered at Uruguaiana
+490,SHP-2026-0182,2026-09-07,Status Change,Departed Shanghai
+491,SHP-2026-0182,2026-10-13,Status Change,Delivered at Itajai
+492,SHP-2026-0182,2026-09-24,Delay,Missed connection - estimated delay 2 day(s)
+493,SHP-2026-0183,2026-09-07,Status Change,Departed Campinas (VCP)
+494,SHP-2026-0183,2026-09-07,Delay,Departure delayed by 1 day(s)
+495,SHP-2026-0183,2026-09-11,Status Change,Delivered at Santiago
+496,SHP-2026-0184,2026-09-26,Status Change,Departed Rio de Janeiro
+497,SHP-2026-0184,2026-11-01,Status Change,Delivered at Shanghai
+498,SHP-2026-0184,2026-10-13,Delay,Port congestion - estimated delay 2 day(s)
+499,SHP-2026-0185,2026-11-04,Status Change,Departed Valencia
+500,SHP-2026-0185,2026-11-29,Status Change,Delivered at Santos
+501,SHP-2026-0185,2026-11-12,Delay,Missed connection - estimated delay 9 day(s)
+502,SHP-2026-0186,2026-09-27,Status Change,Departed Shanghai
+503,SHP-2026-0186,2026-09-27,Delay,Departure delayed by 2 day(s)
+504,SHP-2026-0186,2026-10-04,Status Change,Delivered at Sao Paulo (GRU)
+505,SHP-2026-0187,2026-11-30,Status Change,Departed Valencia
+506,SHP-2026-0188,2026-11-28,Status Change,Departed Houston
+507,SHP-2026-0189,2026-11-13,Status Change,Departed Houston
+508,SHP-2026-0189,2026-11-24,Delay,Vessel schedule change - estimated delay 8 day(s)
+509,SHP-2026-0190,2026-10-13,Status Change,Departed Itajai
+510,SHP-2026-0190,2026-10-13,Delay,Departure delayed by 1 day(s)
+511,SHP-2026-0190,2026-11-20,Status Change,Delivered at Houston
+512,SHP-2026-0190,2026-10-23,Delay,Weather conditions - estimated delay 18 day(s)
+513,SHP-2026-0191,2026-08-29,Status Change,Departed Rio de Janeiro
+514,SHP-2026-0191,2026-10-08,Status Change,Delivered at Rotterdam
+515,SHP-2026-0191,2026-09-09,Delay,Border queue - estimated delay 18 day(s)
+516,SHP-2026-0191,2026-09-09,Damage,Minor damage reported
+517,SHP-2026-0192,2026-11-01,Status Change,Departed Uruguaiana
+518,SHP-2026-0192,2026-11-01,Delay,Departure delayed by 1 day(s)
+519,SHP-2026-0192,2026-11-09,Status Change,Delivered at Santiago
+520,SHP-2026-0193,2026-12-02,Status Change,Departed Shanghai
+521,SHP-2026-0193,2026-12-02,Delay,Departure delayed by 1 day(s)
+522,SHP-2026-0193,2026-12-07,Status Change,Delivered at Campinas (VCP)
+523,SHP-2026-0194,2026-11-28,Status Change,Departed Montevideo
+524,SHP-2026-0194,2026-11-28,Delay,Departure delayed by 3 day(s)
+525,SHP-2026-0194,2026-12-02,Status Change,Delivered at Uruguaiana
+526,SHP-2026-0194,2026-11-30,Damage,Minor damage reported
+527,SHP-2026-0195,2026-12-03,Status Change,Departed Shanghai
+528,SHP-2026-0195,2026-12-03,Delay,Departure delayed by 3 day(s)
+529,SHP-2026-0196,2026-09-05,Status Change,Departed Rotterdam
+530,SHP-2026-0196,2026-09-28,Status Change,Delivered at Itajai
+531,SHP-2026-0197,2026-08-11,Status Change,Departed Rio de Janeiro
+532,SHP-2026-0197,2026-09-07,Status Change,Delivered at Hamburg
+533,SHP-2026-0198,2026-12-08,Status Change,Departed Valencia
+534,SHP-2026-0198,2026-12-08,Delay,Departure delayed by 3 day(s)
+535,SHP-2026-0199,2026-08-22,Status Change,Departed Houston
+536,SHP-2026-0199,2026-08-22,Delay,Departure delayed by 1 day(s)
+537,SHP-2026-0199,2026-09-11,Status Change,Delivered at Paranagua
+538,SHP-2026-0200,2026-09-27,Status Change,Departed Buenos Aires
+539,SHP-2026-0200,2026-10-03,Status Change,Delivered at Foz do Iguacu
+540,SHP-2026-0200,2026-09-29,Delay,Airline capacity shortage - estimated delay 2 day(s)
+541,SHP-2026-0201,2026-10-29,Status Change,Departed Buenos Aires
+542,SHP-2026-0201,2026-11-03,Status Change,Delivered at Uruguaiana
+543,SHP-2026-0202,2026-12-09,Status Change,Departed Frankfurt
+544,SHP-2026-0203,2026-10-30,Status Change,Departed Paranagua
+545,SHP-2026-0203,2026-10-30,Delay,Departure delayed by 1 day(s)
+546,SHP-2026-0203,2026-12-08,Status Change,Delivered at Shenzhen
+547,SHP-2026-0203,2026-11-17,Delay,Airline capacity shortage - estimated delay 2 day(s)
+548,SHP-2026-0203,2026-11-17,Damage,Minor damage reported
+549,SHP-2026-0204,2026-08-05,Status Change,Departed Asuncion
+550,SHP-2026-0204,2026-08-09,Status Change,Delivered at Sao Paulo
+551,SHP-2026-0205,2026-09-26,Status Change,Departed Uruguaiana
+552,SHP-2026-0205,2026-10-05,Status Change,Delivered at Montevideo
+553,SHP-2026-0205,2026-09-28,Delay,Weather conditions - estimated delay 4 day(s)
+554,SHP-2026-0206,2026-10-04,Status Change,Departed Santos
+555,SHP-2026-0206,2026-10-04,Delay,Departure delayed by 1 day(s)
+556,SHP-2026-0206,2026-10-14,Status Change,Delivered at Buenos Aires
+557,SHP-2026-0206,2026-10-08,Delay,Late cargo release - estimated delay 2 day(s)
+558,SHP-2026-0207,2026-07-25,Status Change,Departed Campinas (VCP)
+559,SHP-2026-0207,2026-07-25,Delay,Departure delayed by 2 day(s)
+560,SHP-2026-0207,2026-07-29,Status Change,Delivered at Santiago
+561,SHP-2026-0208,2026-10-07,Status Change,Departed Frankfurt
+562,SHP-2026-0208,2026-10-11,Status Change,Delivered at Sao Paulo (GRU)
+563,SHP-2026-0209,2026-10-20,Status Change,Departed Santiago
+564,SHP-2026-0209,2026-10-23,Status Change,Delivered at Campinas (VCP)
+565,SHP-2026-0210,2026-12-04,Status Change,Departed Montevideo
+566,SHP-2026-0210,2026-12-04,Delay,Departure delayed by 3 day(s)
+567,SHP-2026-0210,2026-12-09,Status Change,Delivered at Foz do Iguacu
+568,SHP-2026-0211,2026-11-19,Status Change,Departed Shanghai
+569,SHP-2026-0211,2026-11-19,Delay,Departure delayed by 1 day(s)
+570,SHP-2026-0211,2026-12-07,Delay,Missed connection - estimated delay 17 day(s)
+571,SHP-2026-0212,2026-11-01,Status Change,Departed Santiago
+572,SHP-2026-0212,2026-11-01,Delay,Departure delayed by 1 day(s)
+573,SHP-2026-0212,2026-11-04,Status Change,Delivered at Sao Paulo (GRU)
+574,SHP-2026-0212,2026-11-02,Customs Hold,Cargo held by customs - released after clearance
+575,SHP-2026-0213,2026-12-05,Status Change,Departed Santiago
+576,SHP-2026-0213,2026-12-05,Delay,Departure delayed by 2 day(s)
+577,SHP-2026-0213,2026-12-09,Status Change,Delivered at Campinas (VCP)
+578,SHP-2026-0214,2026-10-20,Status Change,Departed Itajai
+579,SHP-2026-0214,2026-10-20,Delay,Departure delayed by 1 day(s)
+580,SHP-2026-0214,2026-11-18,Status Change,Delivered at Hamburg
+581,SHP-2026-0214,2026-11-02,Delay,Airline capacity shortage - estimated delay 3 day(s)
+582,SHP-2026-0215,2026-09-06,Status Change,Departed Itajai
+583,SHP-2026-0215,2026-10-14,Status Change,Delivered at Shanghai
+584,SHP-2026-0215,2026-09-24,Delay,Missed connection - estimated delay 2 day(s)
+585,SHP-2026-0216,2026-10-20,Status Change,Departed Shenzhen
+586,SHP-2026-0216,2026-10-20,Delay,Departure delayed by 2 day(s)
+587,SHP-2026-0216,2026-12-10,Status Change,Delivered at Rio de Janeiro
+588,SHP-2026-0216,2026-11-06,Delay,Vessel schedule change - estimated delay 16 day(s)
+589,SHP-2026-0216,2026-11-06,Customs Hold,Cargo held by customs - released after clearance
+590,SHP-2026-0217,2026-11-06,Status Change,Departed Valencia
+591,SHP-2026-0217,2026-11-06,Delay,Departure delayed by 2 day(s)
+592,SHP-2026-0217,2026-11-26,Status Change,Delivered at Paranagua
+593,SHP-2026-0218,2026-09-17,Status Change,Departed Itajai
+594,SHP-2026-0218,2026-09-17,Delay,Departure delayed by 1 day(s)
+595,SHP-2026-0218,2026-10-23,Status Change,Delivered at Shenzhen
+596,SHP-2026-0219,2026-12-07,Status Change,Departed Rotterdam
+597,SHP-2026-0219,2026-12-07,Delay,Departure delayed by 1 day(s)
+598,SHP-2026-0220,2026-10-05,Status Change,Departed Sao Paulo (GRU)
+599,SHP-2026-0220,2026-10-09,Status Change,Delivered at Miami
