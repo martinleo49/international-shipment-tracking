@@ -2,7 +2,7 @@
 
 Demo system to track international shipments, flag exceptions and monitor logistics performance, built with **PostgreSQL**, **SQL** and **Power BI**. All data is synthetic and was generated for portfolio purposes.
 
-![Dashboard](dashboard/dashboard.png)
+![Dashboard](Dashboard/dashboard.png)
 
 ## Objective
 
