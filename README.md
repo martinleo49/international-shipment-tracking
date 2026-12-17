@@ -68,7 +68,7 @@ An n8n workflow reads the shipment data and generates an alert message for every
 4. **Filter** keeps only shipments with status `Delayed` or `Exception` (12 items).
 5. **Edit Fields** builds the message, for example: `ALERT: Shipment SHP-2026-0006 (Los Angeles to Itajai) is Delayed. Planned ETA: 2026-12-05.`
 
-![n8n workflow](Automation/n8n_workflow.png)
+![n8n workflow](automation/n8n%20_workflow.png)
 Next step: send the messages by email or chat and run the workflow on a daily schedule.
 
 ## Related roles
