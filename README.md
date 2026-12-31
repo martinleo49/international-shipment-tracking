@@ -27,7 +27,7 @@ End-to-end logistics analytics and automated alerting project for monitoring int
   - `shipments.csv`
   - `shipment_events.csv`
   - `shipment_documents.csv`
-- `scripts/`
+- `Scripts/`
   - `generate_data.py` — Synthetic dataset generator with dynamic `--ref-date`
 - `sql/`
   - `01_create_tables.sql` — Database schema & constraints
@@ -80,8 +80,8 @@ The `Shipment delay alerts` workflow monitors `Data/shipments.csv` and flags shi
 ### 1. Generate Data
 Run the generator script using the current date or pass a custom reference date:
 
-- Default (uses today's date): `python scripts/generate_data.py`
-- Custom reference date: `python scripts/generate_data.py --ref-date 2026-12-31`
+- Default (uses today's date): `python Scripts/generate_data.py`
+- Custom reference date: `python Scripts/generate_data.py --ref-date 2026-12-31`
 
 ### 2. Set Up & Validate the Database (PostgreSQL)
 Execute the SQL scripts in order:
