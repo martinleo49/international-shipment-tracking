@@ -1,6 +1,6 @@
 # International Shipment Tracking
 
-End-to-end Foreign Trade (*Comércio Exterior*) logistics analytics project built with **Python**, **PostgreSQL**, **Power BI**, and **automation workflows** to monitor international shipments, carrier on-time delivery performance, operational exceptions, and documentation readiness.
+End-to-end Foreign Trade logistics analytics project built with **Python**, **PostgreSQL**, **Power BI**, and **automation workflows** to monitor international shipments, carrier on-time delivery performance, operational exceptions, and documentation readiness.
 
 ---
 
