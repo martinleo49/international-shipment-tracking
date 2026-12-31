@@ -1,6 +1,6 @@
 # International Shipment Tracking
 
-End-to-end logistics analytics and automated alerting project for monitoring international shipments across ocean, air, and road freight. The pipeline covers synthetic data generation, PostgreSQL database modeling and data quality validation, interactive Power BI reporting, and automated delay alerting with n8n.
+End-to-end logistics analytics project for monitoring international shipments across ocean, air, and road freight. The pipeline covers synthetic data generation, PostgreSQL database modeling and data quality validation, interactive Power BI reporting, and automated delay detection with alert-payload preparation using n8n.
 
 ---
 
@@ -10,14 +10,14 @@ End-to-end logistics analytics and automated alerting project for monitoring int
 - **Dynamic Data Generation:** Python script (`generate_data.py`) supporting dynamic reference dates via CLI (`argparse`) for reproducible snapshots.
 - **SQL Analytics & Data Quality:** Analytical queries for KPIs, carrier reliability, delays, and automated integrity checks.
 - **Executive Dashboard (Power BI):** Operational visibility of shipment status, active delay/exception alerts, and carrier On-Time % performance.
-- **Automated Alerting & Resilience (n8n):** Daily scheduled workflow with retry logic, request timeout, and explicit failure logging.
+- **Automated Monitoring & Resilience (n8n):** Daily scheduled workflow with retry logic, request timeout, structured alert-payload preparation, and explicit failure logging.
 
 ---
 
 ## Repository Structure
 
 - `automation/`
-  - `shipment_delay_alerts.json` — n8n workflow (schedule, filter, alerts & error logging)
+  - `shipment_delay_alerts.json` — n8n workflow (schedule, filtering, alert-payload preparation & error logging)
   - `n8n_workflow.png` — Updated workflow screenshot
 - `Dashboard/`
   - `dashboard.png` — Power BI dashboard screenshot
@@ -70,15 +70,18 @@ Numbers validated across **SQL**, **Power BI**, and **n8n** with zero discrepanc
 | **Active Alerts (`Delayed` + `Exception`)** | 12 |
 
 ### On-Time % by Carrier (Top & Bottom)
+
 - **Top performers:** `AeroFreight Express` (76.92%), `SkyBridge Cargo` (73.68%), `Continental Road Freight` (66.67%)
 - **Lowest performer:** `Meridian Container Line` (26.09%)
 
 ### SQL Validation (PostgreSQL)
+
 Diagnostic and carrier performance queries were executed directly in PostgreSQL to validate data integrity and compute on-time delivery rates (`On Time %`) per carrier before building the dashboard.
 
 ![Carrier performance query results in PostgreSQL](docs/carrier_performance_query.png)
 
 ### Power BI Dashboard
+
 The interactive dashboard mirrors the SQL results and highlights the 12 critical active shipments (`Delayed` and `Exception`) with origin country, destination city, status, and planned ETA.
 
 ![Power BI Dashboard](docs/powerbi_dashboard.png)
@@ -87,13 +90,13 @@ The interactive dashboard mirrors the SQL results and highlights the 12 critical
 
 ## Automation Workflow (n8n)
 
-The `Shipment delay alerts` workflow monitors `Data/shipments.csv` and flags shipments requiring immediate follow-up.
+The `Shipment delay alerts` workflow monitors `Data/shipments.csv` and identifies shipments requiring immediate follow-up. It prepares structured alert data for downstream use; **it does not currently send email notifications or deliver alerts through an external communication channel.**
 
 - **Triggers:**
   - `Daily 08:00 Schedule` (automated daily run at 08:00)
   - `When clicking 'Execute workflow'` (manual trigger for testing)
 - **Core Pipeline:**
-  1. `HTTP Request` (`GET` from GitHub raw CSV) with **15s timeout**, **3 retries** (`5s` delay), and error output routing.
+  1. `HTTP Request` (`GET` from GitHub raw CSV) with **15s timeout**, **3 retries** (**5s** delay), and error output routing.
   2. `Extract from File` (parses 220 CSV rows).
   3. `Filter` (retains rows where `status` is `Delayed` or `Exception` — 12 alerts in the current snapshot).
   4. `Edit Fields` (builds a structured payload with `alert_message`, `shipment_id`, `status`, `eta_planned`, and `checked_at`).
@@ -107,12 +110,14 @@ The `Shipment delay alerts` workflow monitors `Data/shipments.csv` and flags shi
 ## How to Reproduce
 
 ### 1. Generate Data
+
 Run the generator script using the current date or pass a custom reference date:
 
 - Default (uses today's date): `python Scripts/generate_data.py`
 - Custom reference date: `python Scripts/generate_data.py --ref-date 2026-12-31`
 
 ### 2. Set Up & Validate the Database (PostgreSQL)
+
 Execute the SQL scripts in order:
 
 1. `sql/01_create_tables.sql`
@@ -121,13 +126,15 @@ Execute the SQL scripts in order:
 4. `sql/02_queries.sql`
 
 ### 3. Open the Power BI Dashboard
+
 1. Open the `.pbix` file in `Dashboard/` with **Power BI Desktop**.
 2. Update the PostgreSQL credentials if needed (Database authentication, `localhost:5432`) and click **Refresh**.
 
 ### 4. Run the n8n Workflow
+
 1. Open n8n (`http://localhost:5678`).
 2. Click **`...`** > **Import from File...** and select `automation/shipment_delay_alerts.json`.
-3. Click **Execute workflow** to verify the pipeline runs end-to-end (or activate the workflow for the daily 08:00 schedule).
+3. Click **Execute workflow** to verify the pipeline runs and prepares the alert payloads (or activate the workflow for the daily 08:00 schedule).
 
 ---
 
