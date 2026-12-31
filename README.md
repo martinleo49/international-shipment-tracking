@@ -73,8 +73,7 @@ The `Shipment delay alerts` workflow monitors `Data/shipments.csv` and flags shi
 - **Error Handling:**
   - Failed HTTP requests are routed to `Log HTTP Failure`, recording `severity`, `error_message`, `failed_at`, and `source_url` instead of failing silently.
 
-![n8n Workflow](automation/n8n_workflow.png.png)
----
+![n8n Workflow](automation/n8n_workflow.png)
 
 ## How to Reproduce
 
