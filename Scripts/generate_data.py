@@ -1,15 +1,27 @@
 """
 Generate synthetic data for the International Shipment Tracking portfolio project.
 All names, IDs and values are fictional. Output: CSV files in ../data
-Run: python scripts/generate_data.py
+Run:
+    python scripts/generate_data.py
+    python scripts/generate_data.py --ref-date 2026-12-11   # reproducible snapshot
 """
+import argparse
 import csv
 import random
 from datetime import date, timedelta
 from pathlib import Path
 
+parser = argparse.ArgumentParser(description="Generate synthetic shipment tracking CSVs.")
+parser.add_argument(
+    "--ref-date",
+    type=date.fromisoformat,
+    default=date.today(),
+    help="Reference date in YYYY-MM-DD format (default: today).",
+)
+args = parser.parse_args()
+
 random.seed(42)
-TODAY = date(2026, 12, 11)  # reference date for the demo dataset
+TODAY = args.ref_date
 N_SHIPMENTS = 220
 OUT = Path(__file__).resolve().parent.parent / "data"
 OUT.mkdir(exist_ok=True)
@@ -111,48 +123,4 @@ for i in range(1, N_SHIPMENTS + 1):
         add_event(etd_actual, "Delay", f"Departure delayed by {(etd_actual - etd_planned).days} day(s)")
     if status == "Delivered":
         add_event(eta_actual, "Status Change", f"Delivered at {d_city}")
-    if delay >= 2:
-        mid = etd_actual + timedelta(days=max(1, planned_transit // 2))
-        add_event(mid, "Delay", f"{random.choice(DELAY_REASONS)} - estimated delay {delay} day(s)")
-    if status == "Delayed" and delay < 2:
-        add_event(eta_planned, "Delay", f"{random.choice(DELAY_REASONS)} - ETA missed")
-
-    docs_pending_prob = 0.03 if status == "Delivered" else 0.15
-    if status == "Exception":
-        kind = random.choice(["Customs Hold", "Customs Hold", "Damage", "Documentation Pending"])
-        d = min(TODAY, etd_actual + timedelta(days=max(1, planned_transit // 2)))
-        desc = {"Customs Hold": f"Cargo held by customs at {d_city if random.random() < .6 else o_city} - inspection",
-                "Damage": "Damaged packaging reported - claim opened",
-                "Documentation Pending": "Shipment blocked: missing documents"}[kind]
-        add_event(d, kind, desc)
-        docs_pending_prob = 0.55 if kind == "Documentation Pending" else 0.2
-    elif status == "Delivered" and random.random() < 0.06:
-        add_event(etd_actual + timedelta(days=max(1, planned_transit // 2)), "Customs Hold",
-                  "Cargo held by customs - released after clearance")
-    elif status == "Delivered" and random.random() < 0.03:
-        add_event(etd_actual + timedelta(days=max(1, planned_transit // 2)), "Damage", "Minor damage reported")
-
-    doc_types = ["Commercial Invoice", TRANSPORT_DOC[modal], "Packing List"]
-    if random.random() < 0.3:
-        doc_types.append("Certificate of Origin")
-    pending_docs = 0
-    for dt in doc_types:
-        st = "Pending" if random.random() < docs_pending_prob else "Received"
-        pending_docs += st == "Pending"
-        documents.append([doc_id, sid, dt, st]); doc_id += 1
-    if status == "Exception" and kind == "Documentation Pending" and pending_docs == 0:
-        documents[-1][3] = "Pending"
-
-
-def write(name, header, rows):
-    with open(OUT / name, "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f); w.writerow(header); w.writerows(rows)
-
-
-write("carriers.csv", ["carrier_id", "carrier_name", "modal"], carriers)
-write("shipments.csv", ["shipment_id", "origin_country", "origin_city", "destination_country",
-                        "destination_city", "carrier_id", "modal", "incoterm", "etd_planned", "etd_actual",
-                        "eta_planned", "eta_actual", "status", "freight_cost_usd"], shipments)
-write("shipment_events.csv", ["event_id", "shipment_id", "event_date", "event_type", "description"], events)
-write("shipment_documents.csv", ["document_id", "shipment_id", "document_type", "doc_status"], documents)
-print(f"carriers={len(carriers)} shipments={len(shipments)} events={len(events)} documents={len(documents)}")
+    
